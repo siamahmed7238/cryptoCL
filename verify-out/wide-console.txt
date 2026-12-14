@@ -1,0 +1,74 @@
+06:26:50 INFO    connecting to okx ...
+06:26:52 INFO    using okx (1259 tickers)
+06:26:52 INFO    scanning 78 coins on okx, timeframes ['1h', '4h']
+06:27:00 INFO    progress 25/78
+06:27:08 INFO    progress 50/78
+06:27:15 INFO    progress 75/78
+06:27:16 INFO    progress 78/78
+Crypto Scanner | okx (live exchange data) | 1h, 4h | scanned 78/78 | 26s
+data as of 2026-12-14 06:00 (UTC) | market risk-on (69% above EMA50) | BTC 47,462.90 -2.0% | setups 8 bull / 6 bear
+
+ #  Symbol        Dir   Score  Rating           Price      24h   Volume  TF  Signals
+ 1  XDP/USDT      BEAR    4.2  WATCH       0.00965300    -9.2%   511.1K  2/2  breakout (1h), trend (1h/4h), rel_strength (1h/4h) +3
+ 2  SPK/USDT      BULL    4.1  WATCH          0.01329    +3.7%   730.6K  2/2  breakout (4h), rel_strength (1h/4h), trend (1h) +1
+ 3  CP/USDT       BEAR    3.6  WATCH       0.00414600    -4.7%   688.5K  2/2  volume_spike (4h), trend (1h/4h), rel_strength (1h/4h)
+ 4  TRX/USDT      BULL    3.5  WATCH          0.27753    +0.9%     3.2M  2/2  breakout (1h/4h), rel_strength (1h/4h), trend (1h) +1
+ 5  KAIA/USDT     BULL    3.5  WATCH          0.02688    +0.3%   664.0K  2/2  volume_spike (4h), rel_strength (4h), trend (1h) +1
+ 6  ACT/USDT      BULL    3.4  WATCH          0.01116   -12.4%     1.4M  2/2  breakout (1h), rsi_reversal (4h), trend (1h/4h) +2
+ 7  PROMPT/USDT   BULL    3.4  WATCH       0.00924000   +35.3%     1.3M  2/2  breakout (4h), rel_strength (1h/4h), trend (1h) +1
+ 8  UMA/USDT      BULL    3.3  WATCH          0.22310    -0.9%   541.5K  2/2  rel_strength (4h), macd_cross (1h), ema_cross (1h) +2
+ 9  XCRCL/USDT    BEAR    3.2  WATCH          45.2200    -2.0%     2.0M  2/2  macd_cross (4h), trend (1h/4h), rel_strength (4h)
+10  DOT/USDT      BULL    3.2  WATCH          0.56750    +2.5%     1.3M  2/2  breakout (4h), rel_strength (1h/4h), trend (1h) +1
+11  ZETA/USDT     BEAR    3.2  WATCH          0.02405    -4.7%   967.8K  2/2  breakout (4h), rel_strength (4h), trend (1h)
+12  XSNDK/USDT    BEAR    3.2  WATCH          85.4900    -2.2%   567.7K  2/2  breakout (1h), trend (1h/4h)
+13  ZAMA/USDT     BEAR    3.0  WATCH          0.03605    -3.5%   960.0K  1/2  breakout (4h), macd_cross (4h), trend (1h/4h) +2
+14  ALGO/USDT     BULL    3.0  WATCH          0.09430    +2.3%   714.8K  2/2  macd_cross (4h), rel_strength (1h/4h), ema_cross (1h)
+06:27:16 INFO    reports written: verify-out/wide/latest.md, verify-out/wide/latest.csv, verify-out/wide/latest.json
+06:27:16 INFO    report added to the GitHub job summary
+--- Telegram message (dry run) ---
+<b>🔎 Crypto Scanner</b> · 2026-12-14 12:26 (Asia/Dhaka)
+Market risk-on · BTC 47,462.90 (-2.0%) · 8 bull / 6 bear setups
+Live data: okx
+
+🔴 <b>XDP/USDT</b> · BEAR · 4.2 WATCH
+Price 0.00965300 (-9.2% 24h) · Vol 511.1K
+breakout (1h), trend (1h/4h), rel_strength (1h/4h) +3
+Stop 0.00997751 · T1 0.00916623 · T2 0.00867947
+
+🟢 <b>SPK/USDT</b> · BULL · 4.1 WATCH
+Price 0.01329 (+3.7% 24h) · Vol 730.6K
+breakout (4h), rel_strength (1h/4h), trend (1h) +1
+Stop 0.01293 · T1 0.01382 · T2 0.01436
+
+🔴 <b>CP/USDT</b> · BEAR · 3.6 WATCH
+Price 0.00414600 (-4.7% 24h) · Vol 688.5K
+volume_spike (4h), trend (1h/4h), rel_strength (1h/4h)
+Stop 0.00427366 · T1 0.00395451 · T2 0.00376303
+
+🟢 <b>TRX/USDT</b> · BULL · 3.5 WATCH
+Price 0.27753 (+0.9% 24h) · Vol 3.2M
+breakout (1h/4h), rel_strength (1h/4h), trend (1h) +1
+Stop 0.27661 · T1 0.27891 · T2 0.28028
+
+🟢 <b>KAIA/USDT</b> · BULL · 3.5 WATCH
+Price 0.02688 (+0.3% 24h) · Vol 664.0K
+volume_spike (4h), rel_strength (4h), trend (1h) +1
+Stop 0.02553 · T1 0.02890 · T2 0.03092
+
+🟢 <b>ACT/USDT</b> · BULL · 3.4 WATCH
+Price 0.01116 (-12.4% 24h) · Vol 1.4M
+breakout (1h), rsi_reversal (4h), trend (1h/4h) +2
+Stop 0.01057 · T1 0.01204 · T2 0.01293
+
+🟢 <b>PROMPT/USDT</b> · BULL · 3.4 WATCH
+Price 0.00924000 (+35.3% 24h) · Vol 1.3M
+breakout (4h), rel_strength (1h/4h), trend (1h) +1
+Stop 0.00798061 · T1 0.01113 · T2 0.01302
+
+🟢 <b>UMA/USDT</b> · BULL · 3.3 WATCH
+Price 0.22310 (-0.9% 24h) · Vol 541.5K
+rel_strength (4h), macd_cross (1h), ema_cross (1h) +2
+Stop 0.21732 · T1 0.23177 · T2 0.24045
+
+<i>Not financial advice. Stops and targets are ATR-based illustrations.</i>
+exit=0
