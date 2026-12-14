@@ -3,6 +3,13 @@ name: Crypto Scan
 on:
   schedule:
     - cron: "7 * * * *" # every hour at minute 07 UTC (avoids the busy :00 slot)
+  push:
+    branches: [main]
+    paths: # a change to the settings or the code runs one scan right away, so a typo shows up at once
+      - config.yaml
+      - requirements.txt
+      - scanner/**
+      - .github/workflows/scan.yml
   workflow_dispatch:
     inputs:
       demo:

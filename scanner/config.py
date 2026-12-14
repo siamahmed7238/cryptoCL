@@ -23,7 +23,7 @@ DEFAULTS: dict[str, Any] = {
     "exchanges": ["okx", "kucoin", "gate", "bitget", "kraken"],  # tried in this order
     "quote": "USDT",
     "top_n": 120,
-    "min_quote_volume": 2_000_000,
+    "min_quote_volume": 1_000_000,
     "exclude_bases": [
         "USDC", "FDUSD", "TUSD", "USDP", "DAI", "USDD", "PYUSD", "EUR", "AEUR",
         "USDE", "USD1", "XUSD", "BUSD", "UST", "USDT",

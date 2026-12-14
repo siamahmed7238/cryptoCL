@@ -54,11 +54,15 @@ def test_is_leveraged_token_detection():
     assert not data.is_leveraged("BTC", bases)
 
 
+# These tests pin the volume floor, so they do not depend on the default in config.py.
+FLOOR = {"source": "demo", "min_quote_volume": 2_000_000}
+
+
 def universe_fixture():
     tickers = {
         "BTC/USDT": tick(60000, 9e8, 1.5),
         "ETH/USDT": tick(3000, 5e8),
-        "SOL/USDT": tick(150, 1e6),  # below the volume floor
+        "SOL/USDT": tick(150, 1e6),  # below the 2M floor pinned by FLOOR
         "DOGE/USDT": {"last": 0.1, "baseVolume": 4e7, "percentage": None},  # volume = 4e7 * 0.1
         "BTC/USDT:USDT": tick(60000, 1e9),  # perpetual swap
         "ETH/USDC": tick(3000, 5e8),  # other quote currency
@@ -74,9 +78,9 @@ def universe_fixture():
     return tickers, markets
 
 
-def test_select_universe_filters_and_ranks(cfg):
+def test_select_universe_filters_and_ranks():
     tickers, markets = universe_fixture()
-    rows = data.select_universe(tickers, markets, cfg)
+    rows = data.select_universe(tickers, markets, load_config(None, FLOOR))
     assert [r.symbol for r in rows] == ["BTC/USDT", "ETH/USDT", "DOGE/USDT"]
     assert rows[0].base == "BTC" and rows[0].change_pct == 1.5
     assert rows[2].quote_volume == pytest.approx(4e6) and rows[2].change_pct is None
@@ -84,13 +88,13 @@ def test_select_universe_filters_and_ranks(cfg):
 
 def test_select_universe_top_n_watchlist_and_only_symbols():
     tickers, markets = universe_fixture()
-    top1 = load_config(None, {"source": "demo", "top_n": 1})
+    top1 = load_config(None, {**FLOOR, "top_n": 1})
     assert [r.symbol for r in data.select_universe(tickers, markets, top1)] == ["BTC/USDT"]
 
-    watch = load_config(None, {"source": "demo", "top_n": 1, "watchlist": "SOL/USDT"})
+    watch = load_config(None, {**FLOOR, "top_n": 1, "watchlist": "SOL/USDT"})
     assert [r.symbol for r in data.select_universe(tickers, markets, watch)] == ["BTC/USDT", "SOL/USDT"]
 
-    only = load_config(None, {"source": "demo", "only_symbols": "sol/usdt, eth/usdt"})
+    only = load_config(None, {**FLOOR, "only_symbols": "sol/usdt, eth/usdt"})
     assert [r.symbol for r in data.select_universe(tickers, markets, only)] == ["ETH/USDT", "SOL/USDT"]
 
 
