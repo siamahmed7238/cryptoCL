@@ -1,0 +1,2 @@
+rank,symbol,direction,rating,score,price,change_24h_pct,quote_volume_24h,aligned_timeframes,stop,targets,risk_pct,signals,generated_at
+1,TRX/USDT,bull,WATCH,3.5,0.27764,1.02,3226646,2/2,0.27672300659376886,0.2790154901093467;0.2803909802186934,0.33,4h:breakout; 1h:breakout; 4h:rel_strength; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-14T06:23:08+00:00

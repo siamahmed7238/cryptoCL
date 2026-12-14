@@ -1,0 +1,72 @@
+date_utc: 2026-12-14T06:22:29Z
+Python 3.12.16
+ccxt               4.5.97
+numpy              2.5.5
+pandas             3.1.2
+PyYAML             6.0.4
+requests           2.34.2
+tzdata             2026.6
+##### okx
+06:22:31 INFO    connecting to okx ...
+06:22:33 INFO    using okx (1259 tickers)
+06:22:33 INFO    scanning 10 coins on okx, timeframes ['1h']
+06:22:35 INFO    progress 10/10
+Crypto Scanner | okx (live exchange data) | 1h | scanned 10/10 | 4s
+data as of 2026-12-14 06:00 (UTC) | market risk-on (70% above EMA50) | BTC 47,462.90 -2.0% | setups 0 bull / 1 bear
+
+ #  Symbol        Dir   Score  Rating           Price      24h   Volume  TF  Signals
+ 1  OKB/USDT      BEAR    3.0  WATCH          83.8100    -3.7%     7.5M  1/1  breakout (1h)
+exit=0
+##### kucoin
+06:22:35 INFO    connecting to kucoin ...
+06:22:37 INFO    using kucoin (966 tickers)
+06:22:37 INFO    scanning 10 coins on kucoin, timeframes ['1h']
+06:22:39 INFO    progress 10/10
+Crypto Scanner | kucoin (live exchange data) | 1h | scanned 9/10 | 4s
+data as of 2026-12-14 06:00 (UTC) | market risk-on (67% above EMA50) | BTC 47,462.80 -2.0% | setups 2 bull / 0 bear
+
+ #  Symbol        Dir   Score  Rating           Price      24h   Volume  TF  Signals
+ 1  ELSA/USDT     BULL    4.5  MODERATE       0.11694    +7.9%    14.6M  1/1  breakout (1h), trend (1h), rel_strength (1h)
+ 2  EDEN/USDT     BULL    4.0  WATCH          0.14370   +54.5%    25.9M  1/1  breakout (1h), trend (1h), rel_strength (1h) +1
+exit=0
+##### gate
+06:22:40 INFO    connecting to gate ...
+06:22:53 INFO    using gate (2120 tickers)
+06:22:53 INFO    scanning 10 coins on gate, timeframes ['1h']
+06:22:55 INFO    progress 10/10
+Crypto Scanner | gate (live exchange data) | 1h | scanned 10/10 | 16s
+data as of 2026-12-14 06:00 (UTC) | market risk-on (60% above EMA50) | BTC 47,460.20 -2.0% | setups 0 bull / 0 bear
+
+No setups above the minimum score.
+exit=0
+##### bitget
+06:22:56 INFO    connecting to bitget ...
+06:22:59 WARNING exchange bitget unavailable: ScannerError: candle check: RWCN/USDT 1h data is stale (newest candle opened 2026-12-12 00:00 UTC)
+Scan failed: No exchange reachable. bitget -> ScannerError: candle check: RWCN/USDT 1h data is stale (newest candle opened 2026-12-12 00:00 UTC)
+exit=1
+##### kraken
+06:23:00 INFO    connecting to kraken ...
+06:23:01 INFO    using kraken (1467 tickers)
+06:23:01 INFO    scanning 4 coins on kraken, timeframes ['1h']
+06:23:06 INFO    progress 4/4
+Crypto Scanner | kraken (live exchange data) | 1h | scanned 4/4 | 6s
+data as of 2026-12-14 06:00 (UTC) | market risk-on (75% above EMA50) | BTC 47,477.70 -2.0% | setups 0 bull / 0 bear
+
+No setups above the minimum score.
+exit=0
+##### binance
+06:23:07 INFO    connecting to binance ...
+06:23:07 WARNING exchange binance unavailable: ExchangeNotAvailable: binance GET https://api.binance.com/api/v3/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibilit
+Scan failed: No exchange reachable. binance -> ExchangeNotAvailable: binance GET https://api.binance.com/api/v3/exchangeInfo 451  {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibilit
+exit=1
+##### bybit
+06:23:07 INFO    connecting to bybit ...
+06:23:08 WARNING exchange bybit unavailable: RateLimitExceeded: bybit GET https://api.bybit.com/v5/market/instruments-info?category=spot 403 Forbidden {
+    error:The Amazon CloudFront distribution is configured to block acc
+Scan failed: No exchange reachable. bybit -> RateLimitExceeded: bybit GET https://api.bybit.com/v5/market/instruments-info?category=spot 403 Forbidden {
+    error:The Amazon CloudFront distribution is configured to block acc
+exit=1

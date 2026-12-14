@@ -1,0 +1,13 @@
+06:23:08 INFO    connecting to okx ...
+06:23:10 INFO    using okx (1259 tickers)
+06:23:10 INFO    scanning 34 coins on okx, timeframes ['1h', '4h']
+06:23:19 INFO    progress 25/34
+06:23:21 INFO    progress 34/34
+Crypto Scanner | okx (live exchange data) | 1h, 4h | scanned 34/34 | 13s
+data as of 2026-12-14 06:00 (UTC) | market risk-on (71% above EMA50) | BTC 47,462.90 -2.0% | setups 1 bull / 0 bear
+
+ #  Symbol        Dir   Score  Rating           Price      24h   Volume  TF  Signals
+ 1  TRX/USDT      BULL    3.5  WATCH          0.27764    +1.0%     3.2M  2/2  breakout (1h/4h), rel_strength (1h/4h), trend (1h) +1
+06:23:21 INFO    reports written: reports/latest.md, reports/latest.csv, reports/latest.json
+06:23:21 INFO    report added to the GitHub job summary
+exit=0
