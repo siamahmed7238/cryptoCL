@@ -1,6 +1,4 @@
-# TEMPORARY - verification only, not part of the product.
-# Runs the scanner once on a GitHub-hosted runner and commits the evidence
-# (logs + reports) back to this branch, so it can be read afterwards.
+# TEMPORARY - verification only, not part of the product (second round: wider universe).
 name: Verify live (temporary)
 
 on:
@@ -18,66 +16,7 @@ env:
   PYTHONUNBUFFERED: "1"
 
 jobs:
-  tests:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    strategy:
-      fail-fast: false
-      matrix:
-        python-version: ["3.11", "3.12", "3.13"]
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: ${{ matrix.python-version }}
-          cache: pip
-          cache-dependency-path: requirements*.txt
-
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements-dev.txt
-
-      - name: Unit tests
-        continue-on-error: true
-        run: |
-          mkdir -p verify-out
-          out="verify-out/tests-py${{ matrix.python-version }}.txt"
-          { python --version; pip list 2>/dev/null | grep -iE '^(ccxt|pandas|numpy|PyYAML|requests|pytest|tzdata) '; } > "$out" 2>&1
-          pytest -q 2>&1 | tail -n 12 >> "$out"
-          echo "pytest_exit=${PIPESTATUS[0]}" >> "$out"
-
-      - name: Demo scan (same as tests.yml)
-        continue-on-error: true
-        run: |
-          out="verify-out/tests-py${{ matrix.python-version }}.txt"
-          python -m scanner --demo --no-telegram --output-dir "$RUNNER_TEMP/demo-report" 2>&1 | tail -n 6 >> "$out"
-          echo "demo_exit=${PIPESTATUS[0]}" >> "$out"
-
-      - name: Publish evidence to this branch
-        if: ${{ !cancelled() }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          BRANCH: ${{ github.ref_name }}
-        run: |
-          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
-          git config user.name "verify-live[bot]"
-          git config user.email "verify-live@users.noreply.github.com"
-          git add -A verify-out
-          git commit -m "chore: tests evidence py${{ matrix.python-version }} [skip ci]" || { echo "nothing to commit"; exit 0; }
-          for _ in 1 2 3 4 5 6 7 8; do
-            if git pull --rebase "$REMOTE" "$BRANCH" && git push "$REMOTE" "HEAD:${BRANCH}"; then exit 0; fi
-            sleep $((RANDOM % 8 + 3))
-          done
-          exit 1
-
-  live:
-    needs: tests
-    if: ${{ !cancelled() }}
+  wide:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -98,56 +37,38 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Restore alert state
-        uses: actions/cache@v5
-        with:
-          path: state/alerts.json
-          key: alert-state-${{ github.run_id }}
-          restore-keys: |
-            alert-state-
-
-      - name: Exchange reachability (product CLI, one exchange at a time)
+      - name: Universe census
         continue-on-error: true
         run: |
           mkdir -p verify-out
-          {
-            echo "date_utc: $(date -u +%FT%TZ)"
-            python --version
-            pip list 2>/dev/null | grep -iE '^(ccxt|pandas|numpy|PyYAML|requests|tzdata) '
-            for ex in okx kucoin gate bitget kraken binance bybit; do
-              echo "##### $ex"
-              timeout 300 python -m scanner --exchanges "$ex" --top 10 --timeframes 1h --no-files --no-telegram --limit 3 2>&1 | tail -n 14
-              echo "exit=${PIPESTATUS[0]}"
-            done
-          } 2>&1 | tee verify-out/exchanges.txt
+          python - <<'PY' 2>&1 | tee verify-out/census.txt
+          import ccxt
+          from scanner.data import USER_AGENT
 
-      - name: Run scanner (same logic as scan.yml, Telegram off)
+          THRESHOLDS = (250_000, 500_000, 1_000_000, 2_000_000, 5_000_000)
+          for ex_id in ("okx", "kucoin", "gate"):
+              try:
+                  ex = getattr(ccxt, ex_id)({"enableRateLimit": True, "timeout": 30000, "userAgent": USER_AGENT})
+                  ex.load_markets()
+                  tickers = ex.fetch_tickers()
+                  vols = []
+                  for sym, t in tickers.items():
+                      m = ex.markets.get(sym) or {}
+                      if m.get("spot") and m.get("quote") == "USDT" and m.get("active") is not False and t.get("quoteVolume"):
+                          vols.append(float(t["quoteVolume"]))
+                  row = ", ".join(f">={th // 1000}k: {sum(v >= th for v in vols)}" for th in THRESHOLDS)
+                  print(f"{ex_id}: {len(vols)} USDT spot pairs with a volume figure | {row}")
+              except Exception as exc:
+                  print(f"{ex_id}: FAILED {type(exc).__name__}: {str(exc)[:120]}")
+          PY
+
+      - name: Wide scan with a Telegram dry run
         continue-on-error: true
-        env:
-          IN_DEMO: "false"
-          IN_TIMEFRAMES: ""
-          IN_SYMBOLS: ""
-          IN_MIN_SCORE: ""
-          IN_TELEGRAM: "false"
         run: |
           mkdir -p verify-out
-          args=()
-          if [ "$IN_DEMO" = "true" ]; then args+=(--demo); fi
-          if [ -n "$IN_TIMEFRAMES" ]; then args+=(--timeframes "$IN_TIMEFRAMES"); fi
-          if [ -n "$IN_SYMBOLS" ]; then args+=(--symbols "$IN_SYMBOLS"); fi
-          if [ -n "$IN_MIN_SCORE" ]; then args+=(--min-score "$IN_MIN_SCORE"); fi
-          if [ "$IN_TELEGRAM" = "false" ]; then args+=(--no-telegram); fi
-          python -m scanner "${args[@]}" 2>&1 | tee verify-out/scan-console.txt
-          echo "exit=${PIPESTATUS[0]}" | tee -a verify-out/scan-console.txt
-
-      - name: Upload reports
-        if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v6
-        with:
-          name: scan-reports-${{ github.run_number }}
-          path: reports/latest.*
-          if-no-files-found: ignore
-          retention-days: 14
+          printf 'telegram:\n  min_score: 3.0\n' > verify-out/dry.yaml
+          python -m scanner -c verify-out/dry.yaml --min-volume 500000 --top 300 --max-results 40 --dry-run-alerts --output-dir verify-out/wide 2>&1 | tee verify-out/wide-console.txt
+          echo "exit=${PIPESTATUS[0]}" | tee -a verify-out/wide-console.txt
 
       - name: Publish evidence to this branch
         if: ${{ !cancelled() }}
@@ -159,10 +80,10 @@ jobs:
           REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
           git config user.name "verify-live[bot]"
           git config user.email "verify-live@users.noreply.github.com"
-          git add -A verify-out reports
-          git commit -m "chore: live scan evidence [skip ci]" || { echo "nothing to commit"; exit 0; }
-          for _ in 1 2 3 4 5 6 7 8; do
+          git add -A verify-out
+          git commit -m "chore: wide-scan evidence [skip ci]" || { echo "nothing to commit"; exit 0; }
+          for _ in 1 2 3 4 5 6; do
             if git pull --rebase "$REMOTE" "$BRANCH" && git push "$REMOTE" "HEAD:${BRANCH}"; then exit 0; fi
-            sleep $((RANDOM % 8 + 3))
+            sleep $((RANDOM % 6 + 3))
           done
           exit 1
