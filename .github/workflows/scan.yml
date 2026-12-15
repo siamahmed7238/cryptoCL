@@ -113,12 +113,12 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
-      # Optional: keep reports/latest.* in the repository.
-      # Turn on with a repository variable: Settings > Secrets and variables > Actions > Variables
-      # > COMMIT_REPORTS = true. This makes one commit per hour, and needs a branch without
-      # "require pull request" protection.
+      # Keeps reports/latest.* in the repository, so the newest result is always at one fixed link
+      # (reports/latest.md). On by default; turn off with a repository variable:
+      # Settings > Secrets and variables > Actions > Variables > COMMIT_REPORTS = false.
+      # Demo runs never touch it. It needs a branch without "require pull request" protection.
       - name: Commit reports
-        if: ${{ vars.COMMIT_REPORTS == 'true' && github.ref_name == github.event.repository.default_branch }}
+        if: ${{ !inputs.demo && vars.COMMIT_REPORTS != 'false' && github.ref_name == github.event.repository.default_branch }}
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
@@ -131,5 +131,13 @@ jobs:
             echo "Reports unchanged, nothing to commit."
             exit 0
           fi
-          git commit -m "chore: update scan report"
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" "HEAD:${BRANCH}"
+          git commit -m "chore: update scan report [skip ci]"
+          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          # If someone pushed while the scan was running, put the report on top of their commit.
+          for _ in 1 2 3; do
+            if git pull --rebase "$REMOTE" "$BRANCH" && git push "$REMOTE" "HEAD:${BRANCH}"; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
