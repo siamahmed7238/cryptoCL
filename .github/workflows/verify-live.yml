@@ -1,4 +1,4 @@
-# TEMPORARY - verification only, not part of the product (third round: market metadata).
+# TEMPORARY - verification only, not part of the product (fourth round: real listings).
 name: Verify live (temporary)
 
 on:
@@ -16,7 +16,7 @@ env:
   PYTHONUNBUFFERED: "1"
 
 jobs:
-  meta:
+  listings:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -37,55 +37,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Market metadata (what tells a stock token from a coin?)
+      - name: Real listings (OKX, KuCoin, Gate)
         continue-on-error: true
         run: |
           mkdir -p verify-out
-          python - <<'PY' 2>&1 | tee verify-out/metadata.txt
-          import collections
-          import ccxt
-          from scanner.data import USER_AGENT
-
-          def load(ex_id):
-              ex = getattr(ccxt, ex_id)({"enableRateLimit": True, "timeout": 30000, "userAgent": USER_AGENT})
-              ex.load_markets()
-              return ex
-
-          # ---- OKX ----
-          ex = load("okx")
-          spot = {s: m for s, m in ex.markets.items() if m.get("spot") and m.get("quote") == "USDT"}
-          cats = collections.Counter(str((m.get("info") or {}).get("instCategory")) for m in spot.values())
-          print("okx spot USDT markets:", len(spot), "| instCategory histogram:", dict(cats))
-          for sym in ["BTC/USDT", "XRP/USDT", "XPL/USDT", "PNUT/USDT", "RLUSD/USDT", "STETH/USDT",
-                      "XSPY/USDT", "XNVDA/USDT", "XGOOGL/USDT", "XQQQ/USDT", "XMU/USDT", "XANT/USDT", "XCRCL/USDT"]:
-              m = ex.markets.get(sym)
-              if not m:
-                  print(" ", sym, "-> not in markets")
-                  continue
-              info = m.get("info") or {}
-              print(" ", sym, {k: info.get(k) for k in ("instCategory", "ruleType", "uly", "state", "instType")})
-          others = sorted(s for s, m in spot.items() if str((m.get("info") or {}).get("instCategory")) != "1")
-          print("okx non-category-1 spot USDT symbols:", len(others))
-          print(", ".join(others)[:1800])
-          print("okx info keys (BTC/USDT):", sorted((ex.markets["BTC/USDT"].get("info") or {}).keys()))
-
-          # ---- KuCoin and Gate: do they list stock tokens, and is there a category field? ----
-          for ex_id in ("kucoin", "gate"):
-              try:
-                  ex = load(ex_id)
-                  tickers = ex.fetch_tickers()
-                  rows = []
-                  for sym, t in tickers.items():
-                      m = ex.markets.get(sym) or {}
-                      if m.get("spot") and m.get("quote") == "USDT" and m.get("active") is not False and (t.get("quoteVolume") or 0) >= 1_000_000:
-                          rows.append((float(t["quoteVolume"]), sym.split("/")[0]))
-                  rows.sort(reverse=True)
-                  print(ex_id, "pairs >= 1M:", len(rows), "->", " ".join(b for _, b in rows))
-                  any_m = next(iter(ex.markets.values()))
-                  print(ex_id, "info keys:", sorted((any_m.get("info") or {}).keys())[:40])
-              except Exception as exc:
-                  print(ex_id, "FAILED", type(exc).__name__, str(exc)[:120])
-          PY
+          python diag4.py 2>&1 | tee verify-out/listings.txt
 
       - name: Publish evidence to this branch
         if: ${{ !cancelled() }}
@@ -98,7 +54,7 @@ jobs:
           git config user.name "verify-live[bot]"
           git config user.email "verify-live@users.noreply.github.com"
           git add -A verify-out
-          git commit -m "chore: metadata evidence [skip ci]" || { echo "nothing to commit"; exit 0; }
+          git commit -m "chore: listings evidence [skip ci]" || { echo "nothing to commit"; exit 0; }
           for _ in 1 2 3 4 5 6; do
             if git pull --rebase "$REMOTE" "$BRANCH" && git push "$REMOTE" "HEAD:${BRANCH}"; then exit 0; fi
             sleep $((RANDOM % 6 + 3))
