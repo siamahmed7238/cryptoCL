@@ -1,0 +1,3 @@
+okx rows: 493
+kucoin rows: 815
+gate rows: 1968
