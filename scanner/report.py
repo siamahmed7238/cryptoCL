@@ -137,6 +137,9 @@ def render_markdown(output: ScanOutput, cfg: dict) -> str:
     if output.failed:
         add("")
         add(f"_{output.failed} coin(s) skipped: no usable candle data (none returned, too short, or too old)._")
+    if output.pegged:
+        add("")
+        add(f"_{output.pegged} coin(s) left out: the price stayed flat (stablecoin or pegged token)._")
     add("")
 
     add("## Market overview")

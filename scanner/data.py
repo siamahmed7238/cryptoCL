@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import logging
+import re
 import threading
 import time
 from dataclasses import dataclass
@@ -83,18 +84,95 @@ def is_stale(df: pd.DataFrame | None, timeframe: str, now, max_bars) -> bool:
     return age is None or age > float(max_bars)
 
 
+_PEG_MIN_BARS = 100
+_PEG_MIN_WINDOW_S = 5 * 86400
+
+
+def is_pegged(df: pd.DataFrame | None, timeframe: str, max_range_pct: float) -> bool:
+    """True when the closing price stayed inside a narrow band for the whole window.
+
+    That is a stablecoin or another pegged token: it has no direction to trade. On real data
+    (OKX, 250 hourly candles) the three stablecoins moved 0.09 to 0.11% while the calmest real
+    coin moved 9.5%, so the default band of 1% separates them with a wide margin. A short window
+    proves nothing (a real coin can sit still for a day), so those are never flagged.
+    """
+    if df is None or max_range_pct <= 0 or len(df) < _PEG_MIN_BARS:
+        return False
+    if len(df) * timeframe_seconds(timeframe) < _PEG_MIN_WINDOW_S:
+        return False
+    close = df["close"]
+    middle = float(close.median())
+    if not middle > 0:
+        return False
+    return (float(close.max()) - float(close.min())) / middle * 100.0 < float(max_range_pct)
+
+
 # ----------------------------------------------------------------------------- universe
 
-_LEVERAGED_SUFFIXES = ("UP", "DOWN", "BULL", "BEAR", "3L", "3S", "5L", "5S")
+_LEVERAGED_WORDS = ("UP", "DOWN", "BULL", "BEAR")
+_LEVERAGED_RATIO = re.compile(r"^[A-Z0-9]+?[235][LS]$")  # BTC3L, ZEC5S, SOXL5L ...
 
 
 def is_leveraged(base: str, all_bases: set[str]) -> bool:
-    """True for leveraged tokens like BTCUP / ETH3L (underlying must exist, so JUP is safe)."""
-    for suffix in _LEVERAGED_SUFFIXES:
+    """True for exchange-made leveraged tokens.
+
+    BTC3L / ZEC5S / SOXL5L (a 2, 3 or 5, then L or S) are recognised by their shape: on Gate that
+    shape matched 432 listings and every one was a leveraged token. BTCUP / BTCDOWN only count
+    when the underlying is listed too, so JUP stays safe.
+    """
+    if _LEVERAGED_RATIO.match(base):
+        return True
+    for suffix in _LEVERAGED_WORDS:
         if base.endswith(suffix) and len(base) > len(suffix):
             if base[: -len(suffix)] in all_bases:
                 return True
     return False
+
+
+# Tickers of the shares and ETFs that exchanges tokenise: the instruments OKX itself labels as
+# tokenised stocks (category 3), plus a few seen on Gate. They are used only to recognise Gate's own
+# <TICKER>G tokens (NVDAG, SPYG) when the exchange gives no usable label.
+_STOCK_TICKERS = frozenset(
+    """
+    AAOI AAPL ABBV ACN ADBE ADI AEHR ALAB AMAT AMC AMD AMGN AMZN ANT APLD APP ARM ASML ASTS AVGO
+    AXTI BAC BE BIDU BMNR BOT BRKB BSP BWET CAT CBRS CEG CGNX CIEN COHR COIN COST CRCL CRDO CRM CRWD
+    CRWV CSCO CVNA CVX CYPH DDOG DELL DKNG DRAM EWJ EWT EWY EWZ FLEX FLNC FLY FWDI GE GEV GILD GLW
+    GME GOOGL GPRO GS GTLB HIMS HOOD HPE HSBC HUT IBKR IBM INFQ INTC INTW IONQ IREN ISRG IVV IWM JNJ
+    JPM KLAC KO KORU KSTR LITE LLY LRCX LUNR LYTE MARA MCD META MINIMAX MPWR MRK MRNA MRVL MSFT MSTR
+    MSTU MU MUU MVLL NBIS NET NFLX NKE NOW NVDA NVDL NVO OKLO OKTA ONDS ORCL OSCR OUST PANW PDD PENG
+    PEP PFE PLTR POET POPMART PURR PYPL QCOM QNT QQQ RAM RDDT RDW RIOT RIVN RKLB ROK SAMSUNG SECZ
+    SHAZ SHEIN SHLD SHOP SIMO SKDD SKHY SKHYNIX SKUU SMCI SMH SNDK SNOW SNXX SOFI SONY SOXL SOXS
+    SPCH SPCX SPY SQQQ STRC TEAM TEM TENCENT TER TLT TMF TQQQ TSEM TSLA TSLL TSM TTMI TTWO TWLO TWST
+    TXN UNH URNM USAR USO UVXY VICR VOO VRT WDC WEN WMT XBI XIAOMI XLE XOM ZHIPU ZHONGJI
+    """.split()
+)
+_STOCK_TOKEN_NAMES = frozenset({"SPCX", "SPCXX"})  # SpaceX tokens: they do not follow the <TICKER>G shape
+
+
+def is_non_crypto_market(market: dict | None) -> bool:
+    """True when the exchange's own market data says this is not a crypto coin.
+
+    OKX gives every instrument a category (1 = crypto, 3 = tokenised shares and ETFs, 4 = commodities).
+    KuCoin lists tokenised shares in its "Stocks" zone. Gate names them ("NVIDIA xStock", "Apple Ondo
+    Tokenized"). A market without such a label counts as crypto.
+    """
+    info = (market or {}).get("info")
+    if not isinstance(info, dict):
+        return False
+    category = info.get("instCategory")
+    if category is not None and str(category).strip() not in ("", "1"):
+        return True
+    if str(info.get("market") or "").strip().lower() == "stocks":
+        return True
+    name = str(info.get("base_name") or "").lower()
+    return "xstock" in name or "ondo tokenized" in name
+
+
+def is_stock_token(base: str) -> bool:
+    """Name check for tokenised shares that carry no label (Gate's NVDAG, SPYG, AAPLG ...)."""
+    if base in _STOCK_TOKEN_NAMES:
+        return True
+    return len(base) > 2 and base.endswith("G") and base[:-1] in _STOCK_TICKERS
 
 
 def _opt_float(value) -> float | None:
@@ -112,6 +190,7 @@ def select_universe(raw_tickers: dict, markets: dict | None, cfg: dict) -> list[
     only = {s.upper() for s in cfg.get("only_symbols", [])}
     watch = {s.upper() for s in cfg.get("watchlist", [])}
     min_volume = float(cfg["min_quote_volume"])
+    skip_non_crypto = bool(cfg.get("exclude_non_crypto", True))
 
     rows: list[Ticker] = []
     for symbol, tick in raw_tickers.items():
@@ -121,6 +200,8 @@ def select_universe(raw_tickers: dict, markets: dict | None, cfg: dict) -> list[
             market = markets.get(symbol)
             if market is None or market.get("spot") is False or market.get("active") is False:
                 continue
+            if skip_non_crypto and is_non_crypto_market(market):
+                continue  # tokenised shares, ETFs, commodities
         last = _opt_float(tick.get("last") if tick.get("last") is not None else tick.get("close"))
         volume = _opt_float(tick.get("quoteVolume"))
         if volume is None:
@@ -134,6 +215,8 @@ def select_universe(raw_tickers: dict, markets: dict | None, cfg: dict) -> list[
 
     all_bases = {r.base for r in rows}
     rows = [r for r in rows if r.base not in excluded and not is_leveraged(r.base, all_bases)]
+    if skip_non_crypto:
+        rows = [r for r in rows if not is_stock_token(r.base)]
     rows.sort(key=lambda r: r.quote_volume, reverse=True)
 
     if only:

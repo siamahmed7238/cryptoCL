@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 
 import pandas as pd
 
-from .data import ScannerError, Ticker, drop_unclosed, is_stale, make_source
+from .data import ScannerError, Ticker, drop_unclosed, is_pegged, is_stale, make_source
 from .indicators import timeframe_seconds
 from .signals import BEAR, BULL, TimeframeAnalysis, analyze_timeframe
 
@@ -92,6 +92,7 @@ class ScanOutput:
     setups_bear: int
     overview: dict
     results: list[Result] = field(default_factory=list)
+    pegged: int = 0  # coins left out because their price stayed flat (stablecoins, pegged tokens)
 
     def to_dict(self) -> dict:
         return _clean(asdict(self))
@@ -252,14 +253,20 @@ def _fetch_btc(source, cfg: dict, now) -> dict[str, pd.DataFrame]:
     return out
 
 
+class PeggedAsset(Exception):
+    """A coin whose price stays flat (a stablecoin or another pegged token): there is nothing to scan."""
+
+
 def _scan_symbol(source, ticker: Ticker, cfg: dict, now, btc_closes: dict):
     """Fetch + analyze every timeframe of one coin. Returns (analyses, change_24h)."""
     analyses: dict[str, TimeframeAnalysis] = {}
+    frames: dict[str, pd.DataFrame | None] = {}
     primary_df = None
     for tf in cfg["timeframes"]:
         df = drop_unclosed(source.fetch_ohlcv(ticker.symbol, tf, cfg["candles"]), tf, now)
         if is_stale(df, tf, now, cfg["max_stale_bars"]):
             df = None  # halted market, delisted pair or frozen feed: old candles are not a fresh signal
+        frames[tf] = df
         if tf == cfg["primary_timeframe"]:
             primary_df = df
         analysis = analyze_timeframe(
@@ -267,6 +274,9 @@ def _scan_symbol(source, ticker: Ticker, cfg: dict, now, btc_closes: dict):
         )
         if analysis is not None:
             analyses[tf] = analysis
+    longest = max(cfg["timeframes"], key=timeframe_seconds)  # the longest window shows a flat price best
+    if is_pegged(frames.get(longest), longest, float(cfg["peg_range_pct"])):
+        raise PeggedAsset(ticker.symbol)
     change = ticker.change_pct
     if change is None:
         change = _change_pct(primary_df, cfg["primary_timeframe"])
@@ -360,7 +370,7 @@ def run_scan(cfg: dict, source=None, now: datetime | None = None) -> ScanOutput:
     universe = source.fetch_universe()
     if not universe:
         raise ScannerError(
-            "No coins matched the filters. Check quote, min_quote_volume and only_symbols."
+            "No coins matched the filters. Check quote, min_quote_volume, only_symbols and exclude_non_crypto."
         )
     log.info("scanning %d coins on %s, timeframes %s", len(universe), source.name, cfg["timeframes"])
 
@@ -368,27 +378,32 @@ def run_scan(cfg: dict, source=None, now: datetime | None = None) -> ScanOutput:
     btc_closes = {tf: df["close"] for tf, df in btc_dfs.items()}
 
     outcomes: dict[str, tuple] = {}
-    failed = 0
+    failed = pegged = 0
     with ThreadPoolExecutor(max_workers=max(1, int(cfg["fetch"]["workers"]))) as pool:
         futures = {pool.submit(_scan_symbol, source, t, cfg, now, btc_closes): t for t in universe}
         for done, future in enumerate(as_completed(futures), start=1):
             ticker = futures[future]
+            analyses, change, left_out = {}, None, False
             try:
                 analyses, change = future.result()
+            except PeggedAsset:
+                left_out = True  # on purpose, so it is not counted as a data failure
+                pegged += 1
+                log.debug("skipping %s: price stayed flat (stablecoin or pegged token)", ticker.symbol)
             except Exception as exc:  # noqa: BLE001 - one bad coin must not stop the scan
                 log.debug("skipping %s: %s", ticker.symbol, exc)
-                analyses, change = {}, None
             if analyses:
                 outcomes[ticker.symbol] = (ticker, analyses, change)
-            else:
+            elif not left_out:
                 failed += 1
             if done % 25 == 0 or done == len(universe):
                 log.info("progress %d/%d", done, len(universe))
 
     if not outcomes:
+        flat = f" {pegged} coin(s) were left out because their price stayed flat (see peg_range_pct)." if pegged else ""
         raise ScannerError(
             "Could not get candle data for any coin (the exchange may be blocking or rate-limiting "
-            "this server, or serving old candles)."
+            "this server, or serving old candles)." + flat
         )
 
     scanned = [outcomes[t.symbol] for t in universe if t.symbol in outcomes]  # stable order
@@ -420,4 +435,5 @@ def run_scan(cfg: dict, source=None, now: datetime | None = None) -> ScanOutput:
         setups_bear=setups_bear,
         overview=build_overview(scanned, btc_dfs, cfg),
         results=results,
+        pegged=pegged,
     )

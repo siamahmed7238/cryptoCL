@@ -23,11 +23,25 @@ DEFAULTS: dict[str, Any] = {
     "exchanges": ["okx", "kucoin", "gate", "bitget", "kraken"],  # tried in this order
     "quote": "USDT",
     "top_n": 120,
-    "min_quote_volume": 2_000_000,
+    "min_quote_volume": 1_000_000,
+    # Never scanned: a flat or copied price carries no signal of its own.
     "exclude_bases": [
-        "USDC", "FDUSD", "TUSD", "USDP", "DAI", "USDD", "PYUSD", "EUR", "AEUR",
-        "USDE", "USD1", "XUSD", "BUSD", "UST", "USDT",
+        # stablecoins and fiat
+        "USDC", "FDUSD", "TUSD", "USDP", "DAI", "USDD", "PYUSD", "EUR", "AEUR", "USDE", "USD1", "XUSD",
+        "BUSD", "UST", "USDT", "RLUSD", "USDG", "USDS", "GUSD", "LUSD", "FRXUSD", "EURC", "USDY", "USDB",
+        "USDX", "SUSD", "USD0", "USDT0", "BFUSD", "USDF", "USDM", "USDL", "AUSD",
+        # gold-backed tokens (they follow the gold price, not the crypto market)
+        "XAUT", "PAXG", "XAUM",
+        # wrapped or staked copies of BTC / ETH / SOL / BNB (they only repeat the coin they wrap)
+        "WBTC", "CBBTC", "GTBTC", "LBTC", "WETH", "STETH", "WSTETH", "BETH", "WBETH", "WEETH", "EETH",
+        "RETH", "CBETH", "METH", "JITOSOL", "MSOL", "BNSOL", "WBNB",
     ],
+    # Tokenised shares / ETFs and commodity tokens are not crypto: skip them (OKX and KuCoin label them
+    # exactly; other exchanges are matched by name, best effort).
+    "exclude_non_crypto": True,
+    # A coin whose closing price stayed inside this % band over the whole candle window is pegged
+    # (a stablecoin we do not know yet) and is skipped. 0 switches the check off.
+    "peg_range_pct": 1.0,
     "watchlist": [],
     "only_symbols": [],
     "timeframes": ["1h", "4h"],
@@ -120,6 +134,17 @@ def _as_list(value: Any, name: str) -> list:
     raise ConfigError(f"'{name}' must be a list")
 
 
+def _as_bool(value: Any, name: str) -> bool:
+    """YAML gives real booleans; also accept the words people type ("yes", "off")."""
+    if isinstance(value, bool):
+        return value
+    if isinstance(value, str) and value.strip().lower() in {"true", "yes", "on"}:
+        return True
+    if isinstance(value, str) and value.strip().lower() in {"false", "no", "off"}:
+        return False
+    raise ConfigError(f"'{name}' must be true or false")
+
+
 def _normalize(cfg: dict) -> dict:
     if cfg["source"] not in {"exchange", "demo"}:
         raise ConfigError("source must be 'exchange' or 'demo'")
@@ -160,6 +185,9 @@ def _normalize(cfg: dict) -> dict:
         raise ConfigError("candles must be >= min_candles")
     if int(cfg["max_stale_bars"]) < 1:
         raise ConfigError("max_stale_bars must be >= 1")
+    cfg["exclude_non_crypto"] = _as_bool(cfg["exclude_non_crypto"], "exclude_non_crypto")
+    if float(cfg["peg_range_pct"]) < 0:
+        raise ConfigError("peg_range_pct must be >= 0 (0 switches the check off)")
     if int(cfg["fetch"]["workers"]) < 1:
         raise ConfigError("fetch.workers must be >= 1")
     if float(cfg["confluence_bonus"]) < 0:
