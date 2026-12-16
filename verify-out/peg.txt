@@ -1,0 +1,7 @@
+source=okx universe=130 scanned=126 failed=0 pegged=4
+pegged coins: ['PYUSD/USDT', 'RLUSD/USDT', 'USDC/USDT', 'USDG/USDT']
+timeframes: ['1h', '4h'] peg_range_pct: 1.0
+--- 1h: 12 smallest close ranges (%), of 130 coins
+    [('USDG', 0.1), ('PYUSD', 0.1), ('RLUSD', 0.11), ('USDC', 0.11), ('ASTER', 8.67), ('TRX', 9.64), ('AVAX', 9.79), ('MEGA', 10.16), ('DYDX', 10.34), ('CT', 10.62), ('BNB', 10.76), ('UNI', 10.99)]
+--- 4h: 12 smallest close ranges (%), of 129 coins
+    [('USDG', 0.16), ('RLUSD', 0.19), ('USDC', 0.2), ('PYUSD', 0.23), ('TRX', 21.66), ('ORBS', 36.3), ('CT', 36.49), ('JUP', 40.65), ('HYPE', 42.25), ('KAIA', 43.0), ('ZBCN', 43.43), ('LAT', 46.32)]
