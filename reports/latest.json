@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:45:27+00:00",
+  "generated_at": "2026-12-23T21:17:59+00:00",
   "source": "okx",
   "quote": "USDT",
   "timeframes": [
@@ -7,516 +7,253 @@
     "4h"
   ],
   "primary_timeframe": "1h",
-  "universe_size": 72,
-  "scanned": 72,
+  "universe_size": 67,
+  "scanned": 67,
   "failed": 0,
-  "duration_s": 24.5,
-  "setups_bull": 5,
-  "setups_bear": 13,
+  "duration_s": 23.0,
+  "setups_bull": 6,
+  "setups_bear": 1,
   "overview": {
-    "mood": "risk-off",
-    "breadth_above_ema50_pct": 27.77777777777778,
-    "uptrend_pct": 18.055555555555554,
-    "downtrend_pct": 38.88888888888889,
+    "mood": "risk-on",
+    "breadth_above_ema50_pct": 83.5820895522388,
+    "uptrend_pct": 49.25373134328358,
+    "downtrend_pct": 10.44776119402985,
     "btc": {
-      "price": 46599.9,
-      "change_24h": 2.444380935631374,
+      "price": 47199.2,
+      "change_24h": 0.30048153547337364,
       "trend": "up",
-      "rsi": 47.36717022136051
+      "rsi": 56.61006479143419
     },
     "top_gainers": [
       {
-        "symbol": "MON/USDT",
-        "change_24h": 13.56
-      },
-      {
-        "symbol": "ZEC/USDT",
-        "change_24h": 12.77
-      },
-      {
-        "symbol": "STRK/USDT",
-        "change_24h": 12.12
-      },
-      {
-        "symbol": "WLFI/USDT",
-        "change_24h": 8.29
-      },
-      {
         "symbol": "XANT/USDT",
-        "change_24h": 7.6
+        "change_24h": 11.63
+      },
+      {
+        "symbol": "MON/USDT",
+        "change_24h": 6.94
+      },
+      {
+        "symbol": "XPL/USDT",
+        "change_24h": 6.64
+      },
+      {
+        "symbol": "PUMP/USDT",
+        "change_24h": 5.45
+      },
+      {
+        "symbol": "XSOXL/USDT",
+        "change_24h": 5.1
       }
     ],
     "top_losers": [
       {
         "symbol": "PROS/USDT",
-        "change_24h": -11.24
-      },
-      {
-        "symbol": "CC/USDT",
-        "change_24h": -5.59
-      },
-      {
-        "symbol": "NIGHT/USDT",
-        "change_24h": -3.43
-      },
-      {
-        "symbol": "FET/USDT",
-        "change_24h": -3.13
+        "change_24h": -6.11
       },
       {
         "symbol": "ZRO/USDT",
-        "change_24h": -2.73
+        "change_24h": -5.76
+      },
+      {
+        "symbol": "XSOXS/USDT",
+        "change_24h": -4.85
+      },
+      {
+        "symbol": "ZEC/USDT",
+        "change_24h": -4.64
+      },
+      {
+        "symbol": "CC/USDT",
+        "change_24h": -4.41
       }
     ],
-    "data_as_of": "2026-12-23T15:00:00+00:00"
+    "data_as_of": "2026-12-23T21:00:00+00:00"
   },
   "results": [
     {
-      "symbol": "PROS/USDT",
-      "base": "PROS",
-      "price": 0.538,
-      "change_24h": -11.235769674971127,
-      "quote_volume": 1657310.3292539,
-      "direction": "bear",
-      "score": 5.58,
+      "symbol": "VVV/USDT",
+      "base": "VVV",
+      "price": 31.55,
+      "change_24h": 4.125412541254126,
+      "quote_volume": 2688515.762555,
+      "direction": "bull",
+      "score": 5.4,
       "rating": "MODERATE",
-      "bull": 0.8,
-      "bear": 5.38,
+      "bull": 4.6,
+      "bear": 0.2,
       "aligned": 2,
       "tf_count": 2,
       "bonus": 1.0,
       "factor": 1.0,
-      "stop": 0.5683260647491859,
+      "stop": 30.704339481379897,
       "targets": [
-        0.49251090287622123,
-        0.44702180575244244
+        32.81849077793016,
+        34.08698155586031
       ],
-      "risk_pct": 5.636815009142353,
+      "risk_pct": 2.6803819924567454,
       "signals": [
-        {
-          "tf": "4h",
-          "name": "breakout",
-          "direction": "bear",
-          "weight": 4.5,
-          "detail": "closed beyond 20-bar low (0.58000), volume x1.6, 1 bar ago"
-        },
         {
           "tf": "1h",
           "name": "breakout",
-          "direction": "bear",
+          "direction": "bull",
           "weight": 3.0,
-          "detail": "closed beyond 20-bar low (0.54260), volume x3.9"
+          "detail": "closed beyond 20-bar high (31.1300), volume x4.7"
         },
         {
           "tf": "1h",
           "name": "volume_spike",
-          "direction": "bear",
-          "weight": 1.956,
-          "detail": "volume x3.9 of average, candle -3.7%"
+          "direction": "bull",
+          "weight": 2.25,
+          "detail": "volume x4.7 of average, candle +3.0%"
         },
         {
-          "tf": "1h",
-          "name": "rsi_reversal",
+          "tf": "4h",
+          "name": "trend",
           "direction": "bull",
           "weight": 1.5,
-          "detail": "RSI crossed back above 30 (now 28), 2 bars ago"
+          "detail": "price > EMA50 > EMA200 (uptrend)"
         },
         {
           "tf": "4h",
           "name": "rel_strength",
-          "direction": "bear",
+          "direction": "bull",
           "weight": 1.5,
-          "detail": "-5.4% vs BTC over 24 bars (coin -5.4%, BTC +0.0%)"
+          "detail": "+9.4% vs BTC over 24 bars (coin +9.7%, BTC +0.4%)"
         },
         {
           "tf": "1h",
           "name": "trend",
-          "direction": "bear",
+          "direction": "bull",
           "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
+          "detail": "price > EMA50 > EMA200 (uptrend)"
         },
         {
           "tf": "1h",
           "name": "rel_strength",
-          "direction": "bear",
+          "direction": "bull",
           "weight": 1.0,
-          "detail": "-12.6% vs BTC over 24 bars (coin -10.2%, BTC +2.4%)"
+          "detail": "+4.8% vs BTC over 24 bars (coin +5.1%, BTC +0.3%)"
+        },
+        {
+          "tf": "4h",
+          "name": "adx",
+          "direction": "bull",
+          "weight": 0.75,
+          "detail": "ADX 37, +DI dominant"
         },
         {
           "tf": "1h",
           "name": "rsi_extreme",
-          "direction": "bull",
+          "direction": "bear",
           "weight": 0.5,
-          "detail": "RSI oversold (28), counter-trend"
+          "detail": "RSI overbought (75), counter-trend"
         },
         {
           "tf": "1h",
           "name": "adx",
-          "direction": "bear",
+          "direction": "bull",
           "weight": 0.5,
-          "detail": "ADX 29, -DI dominant"
+          "detail": "ADX 26, +DI dominant"
         }
       ],
       "timeframes": {
         "1h": {
           "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.5341,
-          "rsi": 28.207750109780363,
-          "adx": 29.30524958671511,
-          "atr": 0.020217376499457238,
-          "atr_pct": 3.7853167008907014,
-          "vol_ratio": 3.9111734547278885,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 2.0,
-          "bear": 7.456,
-          "net": -5.456,
+          "candle_time": "2026-12-23T20:00:00+00:00",
+          "close": 31.92,
+          "rsi": 74.72716808719798,
+          "adx": 25.67188757118919,
+          "atr": 0.5637736790800688,
+          "atr_pct": 1.7662082677947017,
+          "vol_ratio": 4.670811368858623,
+          "trend": "up",
+          "above_ema50": true,
+          "bull": 7.75,
+          "bear": 0.5,
+          "net": 7.25,
           "signals": [
             {
               "name": "volume_spike",
-              "direction": "bear",
-              "weight": 1.956,
-              "detail": "volume x3.9 of average, candle -3.7%"
+              "direction": "bull",
+              "weight": 2.25,
+              "detail": "volume x4.7 of average, candle +3.0%"
             },
             {
               "name": "breakout",
-              "direction": "bear",
-              "weight": 3.0,
-              "detail": "closed beyond 20-bar low (0.54260), volume x3.9"
-            },
-            {
-              "name": "rsi_reversal",
               "direction": "bull",
-              "weight": 1.5,
-              "detail": "RSI crossed back above 30 (now 28), 2 bars ago"
+              "weight": 3.0,
+              "detail": "closed beyond 20-bar high (31.1300), volume x4.7"
             },
             {
               "name": "rsi_extreme",
-              "direction": "bull",
+              "direction": "bear",
               "weight": 0.5,
-              "detail": "RSI oversold (28), counter-trend"
+              "detail": "RSI overbought (75), counter-trend"
             },
             {
               "name": "trend",
-              "direction": "bear",
+              "direction": "bull",
               "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
+              "detail": "price > EMA50 > EMA200 (uptrend)"
             },
             {
               "name": "adx",
-              "direction": "bear",
+              "direction": "bull",
               "weight": 0.5,
-              "detail": "ADX 29, -DI dominant"
+              "detail": "ADX 26, +DI dominant"
             },
             {
               "name": "rel_strength",
-              "direction": "bear",
+              "direction": "bull",
               "weight": 1.0,
-              "detail": "-12.6% vs BTC over 24 bars (coin -10.2%, BTC +2.4%)"
+              "detail": "+4.8% vs BTC over 24 bars (coin +5.1%, BTC +0.3%)"
             }
           ]
         },
         "4h": {
           "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.5477,
-          "rsi": 32.86242098125753,
-          "adx": 23.33082407703397,
-          "atr": 0.03672170696592778,
-          "atr_pct": 6.704711879848052,
-          "vol_ratio": 0.7915793808581906,
-          "trend": "mixed",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 4.0,
-          "net": -4.0,
+          "candle_time": "2026-12-23T16:00:00+00:00",
+          "close": 31.04,
+          "rsi": 62.434768948414316,
+          "adx": 36.745409654979326,
+          "atr": 1.172001318407435,
+          "atr_pct": 3.7757774433229216,
+          "vol_ratio": 0.4877057161829868,
+          "trend": "up",
+          "above_ema50": true,
+          "bull": 2.5,
+          "bear": 0,
+          "net": 2.5,
           "signals": [
             {
-              "name": "breakout",
-              "direction": "bear",
-              "weight": 3.0,
-              "detail": "closed beyond 20-bar low (0.58000), volume x1.6, 1 bar ago"
+              "name": "trend",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "price > EMA50 > EMA200 (uptrend)"
+            },
+            {
+              "name": "adx",
+              "direction": "bull",
+              "weight": 0.5,
+              "detail": "ADX 37, +DI dominant"
             },
             {
               "name": "rel_strength",
-              "direction": "bear",
+              "direction": "bull",
               "weight": 1.0,
-              "detail": "-5.4% vs BTC over 24 bars (coin -5.4%, BTC +0.0%)"
+              "detail": "+9.4% vs BTC over 24 bars (coin +9.7%, BTC +0.4%)"
             }
           ]
         }
       }
     },
     {
-      "symbol": "ZRO/USDT",
-      "base": "ZRO",
-      "price": 0.6088,
-      "change_24h": -2.732065825211695,
-      "quote_volume": 1697599.2491006,
-      "direction": "bear",
-      "score": 4.99,
-      "rating": "MODERATE",
-      "bull": 0.0,
-      "bear": 3.99,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.6243013692243952,
-      "targets": [
-        0.5855479461634072,
-        0.5622958923268145
-      ],
-      "risk_pct": 2.5462170210898765,
-      "signals": [
-        {
-          "tf": "1h",
-          "name": "breakout",
-          "direction": "bear",
-          "weight": 3.0,
-          "detail": "closed beyond 20-bar low (0.61150), volume x3.9"
-        },
-        {
-          "tf": "1h",
-          "name": "volume_spike",
-          "direction": "bear",
-          "weight": 1.969,
-          "detail": "volume x3.9 of average, candle -1.6%"
-        },
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-14.8% vs BTC over 24 bars (coin -14.8%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "1h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "-5.2% vs BTC over 24 bars (coin -2.8%, BTC +2.4%)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.6079,
-          "rsi": 34.53481368711252,
-          "adx": 21.201022990183567,
-          "atr": 0.010334246149596778,
-          "atr_pct": 1.699991141568807,
-          "vol_ratio": 3.9378657301337636,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 6.969,
-          "net": -6.969,
-          "signals": [
-            {
-              "name": "volume_spike",
-              "direction": "bear",
-              "weight": 1.969,
-              "detail": "volume x3.9 of average, candle -1.6%"
-            },
-            {
-              "name": "breakout",
-              "direction": "bear",
-              "weight": 3.0,
-              "detail": "closed beyond 20-bar low (0.61150), volume x3.9"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-5.2% vs BTC over 24 bars (coin -2.8%, BTC +2.4%)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.6214,
-          "rsi": 38.31427061144981,
-          "adx": 19.418471658585496,
-          "atr": 0.02269916338693592,
-          "atr_pct": 3.6529068855706344,
-          "vol_ratio": 1.4574751674282718,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-14.8% vs BTC over 24 bars (coin -14.8%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "TAO/USDT",
-      "base": "TAO",
-      "price": 161.09,
-      "change_24h": -1.6604602893596239,
-      "quote_volume": 5276288.6328469,
-      "direction": "bear",
-      "score": 4.8,
-      "rating": "MODERATE",
-      "bull": 0.0,
-      "bear": 3.8,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 164.34974604180547,
-      "targets": [
-        156.20038093729178,
-        151.31076187458356
-      ],
-      "risk_pct": 2.0235558022257614,
-      "signals": [
-        {
-          "tf": "4h",
-          "name": "breakout",
-          "direction": "bear",
-          "weight": 4.5,
-          "detail": "closed beyond 20-bar low (161.5000), volume x2.6, 2 bars ago"
-        },
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-9.7% vs BTC over 24 bars (coin -9.7%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "macd_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "MACD crossed below signal line"
-        },
-        {
-          "tf": "1h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "-4.5% vs BTC over 24 bars (coin -2.0%, BTC +2.4%)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 160.78,
-          "rsi": 40.21692006672878,
-          "adx": 13.187208362417989,
-          "atr": 2.1731640278703193,
-          "atr_pct": 1.3516382808000493,
-          "vol_ratio": 0.6153986025521692,
-          "trend": "mixed",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "macd_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "MACD crossed below signal line"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-4.5% vs BTC over 24 bars (coin -2.0%, BTC +2.4%)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 163.31,
-          "rsi": 46.118175018104914,
-          "adx": 19.95325390634072,
-          "atr": 4.707060237962845,
-          "atr_pct": 2.882285370132169,
-          "vol_ratio": 1.0544190951013137,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 5.0,
-          "net": -5.0,
-          "signals": [
-            {
-              "name": "breakout",
-              "direction": "bear",
-              "weight": 3.0,
-              "detail": "closed beyond 20-bar low (161.5000), volume x2.6, 2 bars ago"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-9.7% vs BTC over 24 bars (coin -9.7%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "MMT/USDT",
-      "base": "MMT",
-      "price": 0.1475,
-      "change_24h": 6.421356421356421,
-      "quote_volume": 1481057.300698,
+      "symbol": "ENA/USDT",
+      "base": "ENA",
+      "price": 0.12581,
+      "change_24h": 4.320066334991708,
+      "quote_volume": 8345269.2776051,
       "direction": "bull",
       "score": 4.7,
       "rating": "MODERATE",
@@ -526,19 +263,26 @@
       "tf_count": 2,
       "bonus": 1.0,
       "factor": 1.0,
-      "stop": 0.14127207101874822,
+      "stop": 0.12191795526569356,
       "targets": [
-        0.15684189347187766,
-        0.16618378694375532
+        0.13164806710145965,
+        0.13748613420291933
       ],
-      "risk_pct": 4.2223247330520515,
+      "risk_pct": 3.093589328595851,
       "signals": [
         {
           "tf": "1h",
           "name": "breakout",
           "direction": "bull",
           "weight": 3.0,
-          "detail": "closed beyond 20-bar high (0.14840), volume x1.8, 2 bars ago"
+          "detail": "closed beyond 20-bar high (0.12745), volume x4.8, 2 bars ago"
+        },
+        {
+          "tf": "1h",
+          "name": "rsi_reversal",
+          "direction": "bear",
+          "weight": 1.5,
+          "detail": "RSI crossed back below 70 (now 65), 1 bar ago"
         },
         {
           "tf": "4h",
@@ -562,13 +306,6 @@
           "detail": "price > EMA50 > EMA200 (uptrend)"
         },
         {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-22.2% vs BTC over 24 bars (coin -22.2%, BTC +0.0%)"
-        },
-        {
           "tf": "1h",
           "name": "trend",
           "direction": "bull",
@@ -580,44 +317,50 @@
           "name": "rel_strength",
           "direction": "bull",
           "weight": 1.0,
-          "detail": "+6.5% vs BTC over 24 bars (coin +8.9%, BTC +2.4%)"
+          "detail": "+5.7% vs BTC over 24 bars (coin +6.0%, BTC +0.3%)"
         },
         {
           "tf": "4h",
           "name": "adx",
           "direction": "bull",
           "weight": 0.75,
-          "detail": "ADX 37, +DI dominant"
+          "detail": "ADX 33, +DI dominant"
         },
         {
           "tf": "1h",
           "name": "adx",
           "direction": "bull",
           "weight": 0.5,
-          "detail": "ADX 33, +DI dominant"
+          "detail": "ADX 32, +DI dominant"
         }
       ],
       "timeframes": {
         "1h": {
           "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.1481,
-          "rsi": 60.037054014592556,
-          "adx": 32.693669498188854,
-          "atr": 0.00415195265416785,
-          "atr_pct": 2.803479172294294,
-          "vol_ratio": 1.3808607966581776,
+          "candle_time": "2026-12-23T20:00:00+00:00",
+          "close": 0.12712,
+          "rsi": 65.12298500202613,
+          "adx": 31.842949500588848,
+          "atr": 0.002594696489537627,
+          "atr_pct": 2.0411394662819595,
+          "vol_ratio": 0.8372080720615497,
           "trend": "up",
           "above_ema50": true,
           "bull": 5.5,
-          "bear": 0,
-          "net": 5.5,
+          "bear": 1.5,
+          "net": 4.0,
           "signals": [
             {
               "name": "breakout",
               "direction": "bull",
               "weight": 3.0,
-              "detail": "closed beyond 20-bar high (0.14840), volume x1.8, 2 bars ago"
+              "detail": "closed beyond 20-bar high (0.12745), volume x4.8, 2 bars ago"
+            },
+            {
+              "name": "rsi_reversal",
+              "direction": "bear",
+              "weight": 1.5,
+              "detail": "RSI crossed back below 70 (now 65), 1 bar ago"
             },
             {
               "name": "trend",
@@ -629,30 +372,30 @@
               "name": "adx",
               "direction": "bull",
               "weight": 0.5,
-              "detail": "ADX 33, +DI dominant"
+              "detail": "ADX 32, +DI dominant"
             },
             {
               "name": "rel_strength",
               "direction": "bull",
               "weight": 1.0,
-              "detail": "+6.5% vs BTC over 24 bars (coin +8.9%, BTC +2.4%)"
+              "detail": "+5.7% vs BTC over 24 bars (coin +6.0%, BTC +0.3%)"
             }
           ]
         },
         "4h": {
           "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.1453,
-          "rsi": 53.38415403956001,
-          "adx": 37.436721164141986,
-          "atr": 0.011040387251985136,
-          "atr_pct": 7.598339471428172,
-          "vol_ratio": 1.0033604108811007,
+          "candle_time": "2026-12-23T16:00:00+00:00",
+          "close": 0.12775,
+          "rsi": 61.92029913479226,
+          "adx": 32.62638638313408,
+          "atr": 0.004773564785457405,
+          "atr_pct": 3.7366456246241917,
+          "vol_ratio": 2.660342911988443,
           "trend": "up",
           "above_ema50": true,
           "bull": 3.5,
-          "bear": 1.0,
-          "net": 2.5,
+          "bear": 0,
+          "net": 3.5,
           "signals": [
             {
               "name": "macd_cross",
@@ -676,60 +419,185 @@
               "name": "adx",
               "direction": "bull",
               "weight": 0.5,
-              "detail": "ADX 37, +DI dominant"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-22.2% vs BTC over 24 bars (coin -22.2%, BTC +0.0%)"
+              "detail": "ADX 33, +DI dominant"
             }
           ]
         }
       }
     },
     {
-      "symbol": "WLFI/USDT",
-      "base": "WLFI",
-      "price": 0.00656,
-      "change_24h": 8.28656322218554,
-      "quote_volume": 4687944.91361166,
+      "symbol": "ZRO/USDT",
+      "base": "ZRO",
+      "price": 0.614,
+      "change_24h": -5.755947812739831,
+      "quote_volume": 1755686.6713857,
+      "direction": "bear",
+      "score": 4.4,
+      "rating": "WATCH",
+      "bull": 0.4,
+      "bear": 3.8,
+      "aligned": 2,
+      "tf_count": 2,
+      "bonus": 1.0,
+      "factor": 1.0,
+      "stop": 0.6300923654173092,
+      "targets": [
+        0.5898614518740362,
+        0.5657229037480723
+      ],
+      "risk_pct": 2.620906419757202,
+      "signals": [
+        {
+          "tf": "4h",
+          "name": "breakout",
+          "direction": "bear",
+          "weight": 4.5,
+          "detail": "closed beyond 20-bar low (0.61120), volume x2.9, 1 bar ago"
+        },
+        {
+          "tf": "4h",
+          "name": "trend",
+          "direction": "bear",
+          "weight": 1.5,
+          "detail": "price < EMA50 < EMA200 (downtrend)"
+        },
+        {
+          "tf": "4h",
+          "name": "rel_strength",
+          "direction": "bear",
+          "weight": 1.5,
+          "detail": "-13.4% vs BTC over 24 bars (coin -13.0%, BTC +0.4%)"
+        },
+        {
+          "tf": "1h",
+          "name": "macd_cross",
+          "direction": "bull",
+          "weight": 1.0,
+          "detail": "MACD crossed above signal line, 2 bars ago"
+        },
+        {
+          "tf": "1h",
+          "name": "trend",
+          "direction": "bear",
+          "weight": 1.0,
+          "detail": "price < EMA50 < EMA200 (downtrend)"
+        },
+        {
+          "tf": "1h",
+          "name": "rel_strength",
+          "direction": "bear",
+          "weight": 1.0,
+          "detail": "-4.5% vs BTC over 24 bars (coin -4.2%, BTC +0.3%)"
+        }
+      ],
+      "timeframes": {
+        "1h": {
+          "timeframe": "1h",
+          "candle_time": "2026-12-23T20:00:00+00:00",
+          "close": 0.621,
+          "rsi": 47.033969753515436,
+          "adx": 18.53621532796316,
+          "atr": 0.01072824361153948,
+          "atr_pct": 1.7275754607954077,
+          "vol_ratio": 0.27480696030575913,
+          "trend": "down",
+          "above_ema50": false,
+          "bull": 1.0,
+          "bear": 2.0,
+          "net": -1.0,
+          "signals": [
+            {
+              "name": "macd_cross",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "MACD crossed above signal line, 2 bars ago"
+            },
+            {
+              "name": "trend",
+              "direction": "bear",
+              "weight": 1.0,
+              "detail": "price < EMA50 < EMA200 (downtrend)"
+            },
+            {
+              "name": "rel_strength",
+              "direction": "bear",
+              "weight": 1.0,
+              "detail": "-4.5% vs BTC over 24 bars (coin -4.2%, BTC +0.3%)"
+            }
+          ]
+        },
+        "4h": {
+          "timeframe": "4h",
+          "candle_time": "2026-12-23T16:00:00+00:00",
+          "close": 0.6214,
+          "rsi": 40.330306701858056,
+          "adx": 17.809672389311164,
+          "atr": 0.02277427880514543,
+          "atr_pct": 3.664994979907537,
+          "vol_ratio": 1.1958434172790928,
+          "trend": "down",
+          "above_ema50": false,
+          "bull": 0,
+          "bear": 5.0,
+          "net": -5.0,
+          "signals": [
+            {
+              "name": "breakout",
+              "direction": "bear",
+              "weight": 3.0,
+              "detail": "closed beyond 20-bar low (0.61120), volume x2.9, 1 bar ago"
+            },
+            {
+              "name": "trend",
+              "direction": "bear",
+              "weight": 1.0,
+              "detail": "price < EMA50 < EMA200 (downtrend)"
+            },
+            {
+              "name": "rel_strength",
+              "direction": "bear",
+              "weight": 1.0,
+              "detail": "-13.4% vs BTC over 24 bars (coin -13.0%, BTC +0.4%)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "symbol": "XSPCX/USDT",
+      "base": "XSPCX",
+      "price": 155.21,
+      "change_24h": 2.8561961563949634,
+      "quote_volume": 2310714.0484497,
       "direction": "bull",
-      "score": 4.65,
-      "rating": "MODERATE",
-      "bull": 5.25,
+      "score": 3.9,
+      "rating": "WATCH",
+      "bull": 4.5,
       "bear": 0.6,
       "aligned": 1,
       "tf_count": 2,
       "bonus": 0.0,
       "factor": 1.0,
-      "stop": 0.006279598884190681,
+      "stop": 152.99475152470117,
       "targets": [
-        0.006980601673713978,
-        0.007401203347427957
+        158.53287271294826,
+        161.85574542589654
       ],
-      "risk_pct": 4.274407253190841,
+      "risk_pct": 1.4272588591578146,
       "signals": [
         {
           "tf": "4h",
           "name": "breakout",
           "direction": "bull",
           "weight": 4.5,
-          "detail": "closed beyond 20-bar high (0.00708000), volume x7.9"
-        },
-        {
-          "tf": "4h",
-          "name": "volume_spike",
-          "direction": "bull",
-          "weight": 3.375,
-          "detail": "volume x7.9 of average, candle +11.0%"
+          "detail": "closed beyond 20-bar high (156.7900), volume x3.6, 1 bar ago"
         },
         {
           "tf": "1h",
           "name": "rsi_reversal",
           "direction": "bear",
           "weight": 1.5,
-          "detail": "RSI crossed back below 70 (now 55), 2 bars ago"
+          "detail": "RSI crossed back below 70 (now 56), 2 bars ago"
         },
         {
           "tf": "4h",
@@ -743,41 +611,48 @@
           "name": "ema_cross",
           "direction": "bull",
           "weight": 1.5,
-          "detail": "EMA9 crossed above EMA21"
+          "detail": "EMA9 crossed above EMA21, 1 bar ago"
+        },
+        {
+          "tf": "4h",
+          "name": "trend",
+          "direction": "bull",
+          "weight": 1.5,
+          "detail": "price > EMA50 > EMA200 (uptrend)"
         },
         {
           "tf": "1h",
-          "name": "rel_strength",
+          "name": "trend",
           "direction": "bull",
           "weight": 1.0,
-          "detail": "+7.2% vs BTC over 24 bars (coin +9.7%, BTC +2.4%)"
+          "detail": "price > EMA50 > EMA200 (uptrend)"
         },
         {
           "tf": "4h",
           "name": "adx",
           "direction": "bull",
           "weight": 0.75,
-          "detail": "ADX 26, +DI dominant"
+          "detail": "ADX 28, +DI dominant"
         },
         {
           "tf": "1h",
           "name": "adx",
           "direction": "bull",
           "weight": 0.5,
-          "detail": "ADX 43, +DI dominant"
+          "detail": "ADX 26, +DI dominant"
         }
       ],
       "timeframes": {
         "1h": {
           "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.006616,
-          "rsi": 55.3245119393354,
-          "adx": 43.140467203584926,
-          "atr": 0.0001869340772062128,
-          "atr_pct": 2.825484842899226,
-          "vol_ratio": 0.8660495818239773,
-          "trend": "mixed",
+          "candle_time": "2026-12-23T20:00:00+00:00",
+          "close": 155.1,
+          "rsi": 55.744434780683584,
+          "adx": 26.49932203286521,
+          "atr": 1.476832316865896,
+          "atr_pct": 0.9521807329889723,
+          "vol_ratio": 2.0817193709813497,
+          "trend": "up",
           "above_ema50": true,
           "bull": 1.5,
           "bear": 1.5,
@@ -787,48 +662,42 @@
               "name": "rsi_reversal",
               "direction": "bear",
               "weight": 1.5,
-              "detail": "RSI crossed back below 70 (now 55), 2 bars ago"
+              "detail": "RSI crossed back below 70 (now 56), 2 bars ago"
+            },
+            {
+              "name": "trend",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "price > EMA50 > EMA200 (uptrend)"
             },
             {
               "name": "adx",
               "direction": "bull",
               "weight": 0.5,
-              "detail": "ADX 43, +DI dominant"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bull",
-              "weight": 1.0,
-              "detail": "+7.2% vs BTC over 24 bars (coin +9.7%, BTC +2.4%)"
+              "detail": "ADX 26, +DI dominant"
             }
           ]
         },
         "4h": {
           "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.00715,
-          "rsi": 66.80200109416091,
-          "adx": 26.20570984548519,
-          "atr": 0.00028484548359387224,
-          "atr_pct": 3.9838529173968142,
-          "vol_ratio": 7.948465885721928,
-          "trend": "mixed",
+          "candle_time": "2026-12-23T16:00:00+00:00",
+          "close": 155.59,
+          "rsi": 56.11091735510519,
+          "adx": 27.57089599758277,
+          "atr": 2.696526145047002,
+          "atr_pct": 1.7330973359772492,
+          "vol_ratio": 2.698867269568978,
+          "trend": "up",
           "above_ema50": true,
-          "bull": 7.75,
+          "bull": 6.5,
           "bear": 0,
-          "net": 7.75,
+          "net": 6.5,
           "signals": [
-            {
-              "name": "volume_spike",
-              "direction": "bull",
-              "weight": 2.25,
-              "detail": "volume x7.9 of average, candle +11.0%"
-            },
             {
               "name": "breakout",
               "direction": "bull",
               "weight": 3.0,
-              "detail": "closed beyond 20-bar high (0.00708000), volume x7.9"
+              "detail": "closed beyond 20-bar high (156.7900), volume x3.6, 1 bar ago"
             },
             {
               "name": "macd_cross",
@@ -840,248 +709,13 @@
               "name": "ema_cross",
               "direction": "bull",
               "weight": 1.0,
-              "detail": "EMA9 crossed above EMA21"
+              "detail": "EMA9 crossed above EMA21, 1 bar ago"
             },
             {
-              "name": "adx",
+              "name": "trend",
               "direction": "bull",
-              "weight": 0.5,
-              "detail": "ADX 26, +DI dominant"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "XAUT/USDT",
-      "base": "XAUT",
-      "price": 3570.7,
-      "change_24h": -0.6621226874391432,
-      "quote_volume": 4330361.4389777,
-      "direction": "bear",
-      "score": 4.4,
-      "rating": "WATCH",
-      "bull": 0.0,
-      "bear": 3.4,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 3588.649992203179,
-      "targets": [
-        3543.775011695231,
-        3516.850023390462
-      ],
-      "risk_pct": 0.5027023329649437,
-      "signals": [
-        {
-          "tf": "1h",
-          "name": "breakout",
-          "direction": "bear",
-          "weight": 3.0,
-          "detail": "closed beyond 20-bar low (3,571.50), volume x2.9, 1 bar ago"
-        },
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "1h",
-          "name": "macd_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "MACD crossed below signal line, 1 bar ago"
-        },
-        {
-          "tf": "1h",
-          "name": "ema_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "EMA9 crossed below EMA21, 2 bars ago"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "1h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "-3.1% vs BTC over 24 bars (coin -0.7%, BTC +2.4%)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 3568.9,
-          "rsi": 39.4017792134476,
-          "adx": 16.149389357458723,
-          "atr": 11.966661468786164,
-          "atr_pct": 0.3353039162987521,
-          "vol_ratio": 1.2374201015998174,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 7.0,
-          "net": -7.0,
-          "signals": [
-            {
-              "name": "breakout",
-              "direction": "bear",
-              "weight": 3.0,
-              "detail": "closed beyond 20-bar low (3,571.50), volume x2.9, 1 bar ago"
-            },
-            {
-              "name": "macd_cross",
-              "direction": "bear",
               "weight": 1.0,
-              "detail": "MACD crossed below signal line, 1 bar ago"
-            },
-            {
-              "name": "ema_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "EMA9 crossed below EMA21, 2 bars ago"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-3.1% vs BTC over 24 bars (coin -0.7%, BTC +2.4%)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 3588.5,
-          "rsi": 38.97790528785584,
-          "adx": 19.454570955985183,
-          "atr": 19.28678324119709,
-          "atr_pct": 0.5374608678054086,
-          "vol_ratio": 0.8990343547635012,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 1.0,
-          "net": -1.0,
-          "signals": [
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "SKY/USDT",
-      "base": "SKY",
-      "price": 0.04342,
-      "change_24h": 1.7338331771321462,
-      "quote_volume": 1712225.341782,
-      "direction": "bear",
-      "score": 4.13,
-      "rating": "WATCH",
-      "bull": 0.2,
-      "bear": 3.33,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.04493144399655591,
-      "targets": [
-        0.04115283400516614,
-        0.038885668010332275
-      ],
-      "risk_pct": 3.4809857129339203,
-      "signals": [
-        {
-          "tf": "4h",
-          "name": "volume_spike",
-          "direction": "bear",
-          "weight": 3.32,
-          "detail": "volume x4.4 of average, candle -2.7%"
-        },
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-9.5% vs BTC over 24 bars (coin -9.4%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "ema_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "EMA9 crossed below EMA21, 2 bars ago"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "1h",
-          "name": "adx",
-          "direction": "bull",
-          "weight": 0.5,
-          "detail": "ADX 28, +DI dominant"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.04298,
-          "rsi": 42.532270324519466,
-          "adx": 27.932712755329828,
-          "atr": 0.0010076293310372724,
-          "atr_pct": 2.3444144509941194,
-          "vol_ratio": 0.19181875555415517,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0.5,
-          "bear": 2.0,
-          "net": -1.5,
-          "signals": [
-            {
-              "name": "ema_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "EMA9 crossed below EMA21, 2 bars ago"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
+              "detail": "price > EMA50 > EMA200 (uptrend)"
             },
             {
               "name": "adx",
@@ -1090,197 +724,37 @@
               "detail": "ADX 28, +DI dominant"
             }
           ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.04309,
-          "rsi": 45.07613064386889,
-          "adx": 19.08697534922042,
-          "atr": 0.0018958888860846409,
-          "atr_pct": 4.399834964225205,
-          "vol_ratio": 4.425950549460104,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 4.213,
-          "net": -4.213,
-          "signals": [
-            {
-              "name": "volume_spike",
-              "direction": "bear",
-              "weight": 2.213,
-              "detail": "volume x4.4 of average, candle -2.7%"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-9.5% vs BTC over 24 bars (coin -9.4%, BTC +0.0%)"
-            }
-          ]
         }
       }
     },
     {
-      "symbol": "FET/USDT",
-      "base": "FET",
-      "price": 0.07852,
-      "change_24h": -3.1334813718233407,
-      "quote_volume": 2274248.35450342,
-      "direction": "bear",
-      "score": 3.8,
-      "rating": "WATCH",
-      "bull": 0.0,
-      "bear": 2.8,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.08042127313202453,
-      "targets": [
-        0.07566809030196321,
-        0.07281618060392643
-      ],
-      "risk_pct": 2.421387075935464,
-      "signals": [
-        {
-          "tf": "1h",
-          "name": "breakout",
-          "direction": "bear",
-          "weight": 2.0,
-          "detail": "closed beyond 20-bar low (0.07859)"
-        },
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-11.8% vs BTC over 24 bars (coin -11.8%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "1h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "-5.3% vs BTC over 24 bars (coin -2.9%, BTC +2.4%)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.07782,
-          "rsi": 34.41738494466267,
-          "adx": 13.436327228526393,
-          "atr": 0.0012675154213496842,
-          "atr_pct": 1.6287784905547213,
-          "vol_ratio": 1.3260038526144637,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 4.0,
-          "net": -4.0,
-          "signals": [
-            {
-              "name": "breakout",
-              "direction": "bear",
-              "weight": 2.0,
-              "detail": "closed beyond 20-bar low (0.07859)"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-5.3% vs BTC over 24 bars (coin -2.9%, BTC +2.4%)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.07995,
-          "rsi": 43.31196553081968,
-          "adx": 14.124654506299219,
-          "atr": 0.0028894255469656556,
-          "atr_pct": 3.614040709150289,
-          "vol_ratio": 0.3067834340152087,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-11.8% vs BTC over 24 bars (coin -11.8%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "TRX/USDT",
-      "base": "TRX",
-      "price": 0.28281,
-      "change_24h": 1.0685440640411692,
-      "quote_volume": 5355102.072946601,
+      "symbol": "MMT/USDT",
+      "base": "MMT",
+      "price": 0.1459,
+      "change_24h": 4.587813620071684,
+      "quote_volume": 1523542.637653,
       "direction": "bull",
-      "score": 3.7,
+      "score": 3.5,
       "rating": "WATCH",
-      "bull": 2.7,
-      "bear": 0.0,
+      "bull": 3.1,
+      "bear": 0.6,
       "aligned": 2,
       "tf_count": 2,
       "bonus": 1.0,
       "factor": 1.0,
-      "stop": 0.28144583900546444,
+      "stop": 0.14042758761732213,
       "targets": [
-        0.28485624149180333,
-        0.28690248298360665
+        0.1541086185740168,
+        0.16231723714803362
       ],
-      "risk_pct": 0.4823595327377232,
+      "risk_pct": 3.7507966982027914,
       "signals": [
         {
           "tf": "4h",
-          "name": "breakout",
+          "name": "macd_cross",
           "direction": "bull",
-          "weight": 3.0,
-          "detail": "closed beyond 20-bar high (0.28414), 1 bar ago"
+          "weight": 1.5,
+          "detail": "MACD crossed above signal line, 2 bars ago"
         },
         {
           "tf": "4h",
@@ -1288,6 +762,321 @@
           "direction": "bull",
           "weight": 1.5,
           "detail": "EMA9 crossed above EMA21, 2 bars ago"
+        },
+        {
+          "tf": "4h",
+          "name": "trend",
+          "direction": "bull",
+          "weight": 1.5,
+          "detail": "price > EMA50 > EMA200 (uptrend)"
+        },
+        {
+          "tf": "4h",
+          "name": "rel_strength",
+          "direction": "bear",
+          "weight": 1.5,
+          "detail": "-13.3% vs BTC over 24 bars (coin -12.9%, BTC +0.4%)"
+        },
+        {
+          "tf": "1h",
+          "name": "trend",
+          "direction": "bull",
+          "weight": 1.0,
+          "detail": "price > EMA50 > EMA200 (uptrend)"
+        },
+        {
+          "tf": "1h",
+          "name": "rel_strength",
+          "direction": "bull",
+          "weight": 1.0,
+          "detail": "+5.4% vs BTC over 24 bars (coin +5.7%, BTC +0.3%)"
+        },
+        {
+          "tf": "4h",
+          "name": "adx",
+          "direction": "bull",
+          "weight": 0.75,
+          "detail": "ADX 38, +DI dominant"
+        },
+        {
+          "tf": "1h",
+          "name": "adx",
+          "direction": "bull",
+          "weight": 0.5,
+          "detail": "ADX 33, +DI dominant"
+        }
+      ],
+      "timeframes": {
+        "1h": {
+          "timeframe": "1h",
+          "candle_time": "2026-12-23T20:00:00+00:00",
+          "close": 0.1447,
+          "rsi": 52.072023519094714,
+          "adx": 32.82856581443572,
+          "atr": 0.0036482749217852484,
+          "atr_pct": 2.521268086928299,
+          "vol_ratio": 0.35072123399721994,
+          "trend": "up",
+          "above_ema50": true,
+          "bull": 2.5,
+          "bear": 0,
+          "net": 2.5,
+          "signals": [
+            {
+              "name": "trend",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "price > EMA50 > EMA200 (uptrend)"
+            },
+            {
+              "name": "adx",
+              "direction": "bull",
+              "weight": 0.5,
+              "detail": "ADX 33, +DI dominant"
+            },
+            {
+              "name": "rel_strength",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "+5.4% vs BTC over 24 bars (coin +5.7%, BTC +0.3%)"
+            }
+          ]
+        },
+        "4h": {
+          "timeframe": "4h",
+          "candle_time": "2026-12-23T16:00:00+00:00",
+          "close": 0.1472,
+          "rsi": 54.5836092362246,
+          "adx": 37.959208731038764,
+          "atr": 0.010260844112135827,
+          "atr_pct": 6.970682141396621,
+          "vol_ratio": 0.4608112925120356,
+          "trend": "up",
+          "above_ema50": true,
+          "bull": 3.5,
+          "bear": 1.0,
+          "net": 2.5,
+          "signals": [
+            {
+              "name": "macd_cross",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "MACD crossed above signal line, 2 bars ago"
+            },
+            {
+              "name": "ema_cross",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "EMA9 crossed above EMA21, 2 bars ago"
+            },
+            {
+              "name": "trend",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "price > EMA50 > EMA200 (uptrend)"
+            },
+            {
+              "name": "adx",
+              "direction": "bull",
+              "weight": 0.5,
+              "detail": "ADX 38, +DI dominant"
+            },
+            {
+              "name": "rel_strength",
+              "direction": "bear",
+              "weight": 1.0,
+              "detail": "-13.3% vs BTC over 24 bars (coin -12.9%, BTC +0.4%)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "symbol": "XANT/USDT",
+      "base": "XANT",
+      "price": 153.78,
+      "change_24h": 11.628919860627178,
+      "quote_volume": 2140436.1863547,
+      "direction": "bull",
+      "score": 3.3,
+      "rating": "WATCH",
+      "bull": 2.5,
+      "bear": 0.2,
+      "aligned": 2,
+      "tf_count": 2,
+      "bonus": 1.0,
+      "factor": 1.0,
+      "stop": 150.37570743826953,
+      "targets": [
+        158.8864388425957,
+        163.9928776851914
+      ],
+      "risk_pct": 2.213742074216714,
+      "signals": [
+        {
+          "tf": "4h",
+          "name": "macd_cross",
+          "direction": "bull",
+          "weight": 1.5,
+          "detail": "MACD crossed above signal line"
+        },
+        {
+          "tf": "4h",
+          "name": "trend",
+          "direction": "bull",
+          "weight": 1.5,
+          "detail": "price > EMA50 > EMA200 (uptrend)"
+        },
+        {
+          "tf": "1h",
+          "name": "trend",
+          "direction": "bull",
+          "weight": 1.0,
+          "detail": "price > EMA50 > EMA200 (uptrend)"
+        },
+        {
+          "tf": "1h",
+          "name": "rel_strength",
+          "direction": "bull",
+          "weight": 1.0,
+          "detail": "+10.6% vs BTC over 24 bars (coin +10.9%, BTC +0.3%)"
+        },
+        {
+          "tf": "4h",
+          "name": "adx",
+          "direction": "bull",
+          "weight": 0.75,
+          "detail": "ADX 30, +DI dominant"
+        },
+        {
+          "tf": "1h",
+          "name": "rsi_extreme",
+          "direction": "bear",
+          "weight": 0.5,
+          "detail": "RSI overbought (74), counter-trend"
+        },
+        {
+          "tf": "1h",
+          "name": "adx",
+          "direction": "bull",
+          "weight": 0.5,
+          "detail": "ADX 29, +DI dominant"
+        }
+      ],
+      "timeframes": {
+        "1h": {
+          "timeframe": "1h",
+          "candle_time": "2026-12-23T20:00:00+00:00",
+          "close": 152.81,
+          "rsi": 74.01238148278603,
+          "adx": 29.402876801930855,
+          "atr": 2.2695283744869754,
+          "atr_pct": 1.4851962400935643,
+          "vol_ratio": 0.48915737234290335,
+          "trend": "up",
+          "above_ema50": true,
+          "bull": 2.5,
+          "bear": 0.5,
+          "net": 2.0,
+          "signals": [
+            {
+              "name": "rsi_extreme",
+              "direction": "bear",
+              "weight": 0.5,
+              "detail": "RSI overbought (74), counter-trend"
+            },
+            {
+              "name": "trend",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "price > EMA50 > EMA200 (uptrend)"
+            },
+            {
+              "name": "adx",
+              "direction": "bull",
+              "weight": 0.5,
+              "detail": "ADX 29, +DI dominant"
+            },
+            {
+              "name": "rel_strength",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "+10.6% vs BTC over 24 bars (coin +10.9%, BTC +0.3%)"
+            }
+          ]
+        },
+        "4h": {
+          "timeframe": "4h",
+          "candle_time": "2026-12-23T16:00:00+00:00",
+          "close": 152.68,
+          "rsi": 62.0849550053461,
+          "adx": 29.698441097525166,
+          "atr": 4.763568454510963,
+          "atr_pct": 3.119968859386274,
+          "vol_ratio": 0.694841563467195,
+          "trend": "up",
+          "above_ema50": true,
+          "bull": 2.5,
+          "bear": 0,
+          "net": 2.5,
+          "signals": [
+            {
+              "name": "macd_cross",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "MACD crossed above signal line"
+            },
+            {
+              "name": "trend",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "price > EMA50 > EMA200 (uptrend)"
+            },
+            {
+              "name": "adx",
+              "direction": "bull",
+              "weight": 0.5,
+              "detail": "ADX 30, +DI dominant"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "symbol": "XQQQ/USDT",
+      "base": "XQQQ",
+      "price": 678.16,
+      "change_24h": 1.1484652328252245,
+      "quote_volume": 2100555.07627048,
+      "direction": "bull",
+      "score": 3.1,
+      "rating": "WATCH",
+      "bull": 2.1,
+      "bear": 0.0,
+      "aligned": 2,
+      "tf_count": 2,
+      "bonus": 1.0,
+      "factor": 1.0,
+      "stop": 674.5256975149022,
+      "targets": [
+        683.6114537276467,
+        689.0629074552933
+      ],
+      "risk_pct": 0.5359063473365849,
+      "signals": [
+        {
+          "tf": "1h",
+          "name": "breakout",
+          "direction": "bull",
+          "weight": 2.0,
+          "detail": "closed beyond 20-bar high (675.7700)"
+        },
+        {
+          "tf": "4h",
+          "name": "trend",
+          "direction": "bull",
+          "weight": 1.5,
+          "detail": "price > EMA50 > EMA200 (uptrend)"
         },
         {
           "tf": "1h",
@@ -1301,26 +1090,48 @@
           "name": "adx",
           "direction": "bull",
           "weight": 0.75,
-          "detail": "ADX 26, +DI dominant"
-        },
-        {
-          "tf": "1h",
-          "name": "adx",
-          "direction": "bull",
-          "weight": 0.5,
-          "detail": "ADX 38, +DI dominant"
+          "detail": "ADX 25, +DI dominant"
         }
       ],
       "timeframes": {
         "1h": {
           "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.28273,
-          "rsi": 53.27553928197653,
-          "adx": 37.9690725327418,
-          "atr": 0.0009094406630237033,
-          "atr_pct": 0.32166401267064104,
-          "vol_ratio": 0.7318268598445339,
+          "candle_time": "2026-12-23T20:00:00+00:00",
+          "close": 677.59,
+          "rsi": 66.77363178040122,
+          "adx": 22.63457532008069,
+          "atr": 2.422868323398523,
+          "atr_pct": 0.3575714404578761,
+          "vol_ratio": 1.193220025665236,
+          "trend": "up",
+          "above_ema50": true,
+          "bull": 3.0,
+          "bear": 0,
+          "net": 3.0,
+          "signals": [
+            {
+              "name": "breakout",
+              "direction": "bull",
+              "weight": 2.0,
+              "detail": "closed beyond 20-bar high (675.7700)"
+            },
+            {
+              "name": "trend",
+              "direction": "bull",
+              "weight": 1.0,
+              "detail": "price > EMA50 > EMA200 (uptrend)"
+            }
+          ]
+        },
+        "4h": {
+          "timeframe": "4h",
+          "candle_time": "2026-12-23T16:00:00+00:00",
+          "close": 675.36,
+          "rsi": 56.15594709811634,
+          "adx": 25.32257941381051,
+          "atr": 4.488625827184148,
+          "atr_pct": 0.6646271362212964,
+          "vol_ratio": 2.0767961971331284,
           "trend": "up",
           "above_ema50": true,
           "bull": 1.5,
@@ -1337,1167 +1148,7 @@
               "name": "adx",
               "direction": "bull",
               "weight": 0.5,
-              "detail": "ADX 38, +DI dominant"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.2838,
-          "rsi": 62.38303715049878,
-          "adx": 25.58682227247727,
-          "atr": 0.0018515485622206034,
-          "atr_pct": 0.6524131649825946,
-          "vol_ratio": 0.6567935271537605,
-          "trend": "mixed",
-          "above_ema50": true,
-          "bull": 3.5,
-          "bear": 0,
-          "net": 3.5,
-          "signals": [
-            {
-              "name": "breakout",
-              "direction": "bull",
-              "weight": 2.0,
-              "detail": "closed beyond 20-bar high (0.28414), 1 bar ago"
-            },
-            {
-              "name": "ema_cross",
-              "direction": "bull",
-              "weight": 1.0,
-              "detail": "EMA9 crossed above EMA21, 2 bars ago"
-            },
-            {
-              "name": "adx",
-              "direction": "bull",
-              "weight": 0.5,
-              "detail": "ADX 26, +DI dominant"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "ASTER/USDT",
-      "base": "ASTER",
-      "price": 0.4036,
-      "change_24h": 3.1961135259524416,
-      "quote_volume": 1108716.5231292,
-      "direction": "bull",
-      "score": 3.6,
-      "rating": "WATCH",
-      "bull": 2.6,
-      "bear": 0.0,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.3970008560603389,
-      "targets": [
-        0.41349871590949167,
-        0.42339743181898326
-      ],
-      "risk_pct": 1.6350703517495266,
-      "signals": [
-        {
-          "tf": "1h",
-          "name": "breakout",
-          "direction": "bull",
-          "weight": 3.0,
-          "detail": "closed beyond 20-bar high (0.40670), volume x30.1, 2 bars ago"
-        },
-        {
-          "tf": "4h",
-          "name": "ema_cross",
-          "direction": "bull",
-          "weight": 1.5,
-          "detail": "EMA9 crossed above EMA21, 1 bar ago"
-        },
-        {
-          "tf": "1h",
-          "name": "macd_cross",
-          "direction": "bull",
-          "weight": 1.0,
-          "detail": "MACD crossed above signal line, 2 bars ago"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bull",
-          "weight": 1.0,
-          "detail": "price > EMA50 > EMA200 (uptrend)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.4047,
-          "rsi": 61.06697105913836,
-          "adx": 24.452665196104626,
-          "atr": 0.004399429293107393,
-          "atr_pct": 1.0870840852748687,
-          "vol_ratio": 1.914452345531555,
-          "trend": "up",
-          "above_ema50": true,
-          "bull": 5.0,
-          "bear": 0,
-          "net": 5.0,
-          "signals": [
-            {
-              "name": "breakout",
-              "direction": "bull",
-              "weight": 3.0,
-              "detail": "closed beyond 20-bar high (0.40670), volume x30.1, 2 bars ago"
-            },
-            {
-              "name": "macd_cross",
-              "direction": "bull",
-              "weight": 1.0,
-              "detail": "MACD crossed above signal line, 2 bars ago"
-            },
-            {
-              "name": "trend",
-              "direction": "bull",
-              "weight": 1.0,
-              "detail": "price > EMA50 > EMA200 (uptrend)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.3995,
-          "rsi": 53.71191855650135,
-          "adx": 22.850921094536645,
-          "atr": 0.008215791482185956,
-          "atr_pct": 2.0565185186948574,
-          "vol_ratio": 0.5571258623633673,
-          "trend": "mixed",
-          "above_ema50": true,
-          "bull": 1.0,
-          "bear": 0,
-          "net": 1.0,
-          "signals": [
-            {
-              "name": "ema_cross",
-              "direction": "bull",
-              "weight": 1.0,
-              "detail": "EMA9 crossed above EMA21, 1 bar ago"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "MON/USDT",
-      "base": "MON",
-      "price": 0.008525,
-      "change_24h": 13.560676701745038,
-      "quote_volume": 2981982.470781,
-      "direction": "bull",
-      "score": 3.5,
-      "rating": "WATCH",
-      "bull": 3.7,
-      "bear": 1.2,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.008232564351248032,
-      "targets": [
-        0.00896365347312795,
-        0.009402306946255901
-      ],
-      "risk_pct": 3.4303301906389074,
-      "signals": [
-        {
-          "tf": "1h",
-          "name": "breakout",
-          "direction": "bull",
-          "weight": 3.0,
-          "detail": "closed beyond 20-bar high (0.00845300), volume x3.6, 2 bars ago"
-        },
-        {
-          "tf": "1h",
-          "name": "rsi_reversal",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "RSI crossed back below 70 (now 68)"
-        },
-        {
-          "tf": "4h",
-          "name": "macd_cross",
-          "direction": "bull",
-          "weight": 1.5,
-          "detail": "MACD crossed above signal line, 2 bars ago"
-        },
-        {
-          "tf": "4h",
-          "name": "ema_cross",
-          "direction": "bull",
-          "weight": 1.5,
-          "detail": "EMA9 crossed above EMA21"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-6.1% vs BTC over 24 bars (coin -6.1%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bull",
-          "weight": 1.0,
-          "detail": "price > EMA50 > EMA200 (uptrend)"
-        },
-        {
-          "tf": "1h",
-          "name": "rel_strength",
-          "direction": "bull",
-          "weight": 1.0,
-          "detail": "+11.8% vs BTC over 24 bars (coin +14.2%, BTC +2.4%)"
-        },
-        {
-          "tf": "4h",
-          "name": "adx",
-          "direction": "bull",
-          "weight": 0.75,
-          "detail": "ADX 27, +DI dominant"
-        },
-        {
-          "tf": "1h",
-          "name": "adx",
-          "direction": "bull",
-          "weight": 0.5,
-          "detail": "ADX 50, +DI dominant"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.008491,
-          "rsi": 68.31291504481096,
-          "adx": 50.103213972944395,
-          "atr": 0.00019495709916797792,
-          "atr_pct": 2.2960440368387456,
-          "vol_ratio": 1.1811093387054867,
-          "trend": "up",
-          "above_ema50": true,
-          "bull": 5.5,
-          "bear": 1.5,
-          "net": 4.0,
-          "signals": [
-            {
-              "name": "breakout",
-              "direction": "bull",
-              "weight": 3.0,
-              "detail": "closed beyond 20-bar high (0.00845300), volume x3.6, 2 bars ago"
-            },
-            {
-              "name": "rsi_reversal",
-              "direction": "bear",
-              "weight": 1.5,
-              "detail": "RSI crossed back below 70 (now 68)"
-            },
-            {
-              "name": "trend",
-              "direction": "bull",
-              "weight": 1.0,
-              "detail": "price > EMA50 > EMA200 (uptrend)"
-            },
-            {
-              "name": "adx",
-              "direction": "bull",
-              "weight": 0.5,
-              "detail": "ADX 50, +DI dominant"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bull",
-              "weight": 1.0,
-              "detail": "+11.8% vs BTC over 24 bars (coin +14.2%, BTC +2.4%)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.008351,
-          "rsi": 59.547799991755234,
-          "adx": 27.304027310050866,
-          "atr": 0.00031113170902431113,
-          "atr_pct": 3.7256820623196156,
-          "vol_ratio": 1.814526056780255,
-          "trend": "mixed",
-          "above_ema50": true,
-          "bull": 2.5,
-          "bear": 1.0,
-          "net": 1.5,
-          "signals": [
-            {
-              "name": "macd_cross",
-              "direction": "bull",
-              "weight": 1.0,
-              "detail": "MACD crossed above signal line, 2 bars ago"
-            },
-            {
-              "name": "ema_cross",
-              "direction": "bull",
-              "weight": 1.0,
-              "detail": "EMA9 crossed above EMA21"
-            },
-            {
-              "name": "adx",
-              "direction": "bull",
-              "weight": 0.5,
-              "detail": "ADX 27, +DI dominant"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-6.1% vs BTC over 24 bars (coin -6.1%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "NEAR/USDT",
-      "base": "NEAR",
-      "price": 2.139,
-      "change_24h": 1.3744075829383886,
-      "quote_volume": 17342372.913651828,
-      "direction": "bear",
-      "score": 3.4,
-      "rating": "WATCH",
-      "bull": 0.0,
-      "bear": 2.4,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 2.190435556945764,
-      "targets": [
-        2.0618466645813536,
-        1.9846933291627074
-      ],
-      "risk_pct": 2.404654368665927,
-      "signals": [
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-10.5% vs BTC over 24 bars (coin -10.5%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "macd_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "MACD crossed below signal line, 1 bar ago"
-        },
-        {
-          "tf": "1h",
-          "name": "ema_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "EMA9 crossed below EMA21"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 2.135,
-          "rsi": 44.114093042854314,
-          "adx": 16.677918451006093,
-          "atr": 0.03429037129717612,
-          "atr_pct": 1.6061063839426755,
-          "vol_ratio": 0.5296862869624426,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 3.0,
-          "net": -3.0,
-          "signals": [
-            {
-              "name": "macd_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "MACD crossed below signal line, 1 bar ago"
-            },
-            {
-              "name": "ema_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "EMA9 crossed below EMA21"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 2.168,
-          "rsi": 42.60222738895867,
-          "adx": 20.28233024937706,
-          "atr": 0.07220288749347813,
-          "atr_pct": 3.330391489551574,
-          "vol_ratio": 0.5442344003192705,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-10.5% vs BTC over 24 bars (coin -10.5%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "SUI/USDT",
-      "base": "SUI",
-      "price": 0.5601,
-      "change_24h": 0.864397622906537,
-      "quote_volume": 5011059.48350421,
-      "direction": "bear",
-      "score": 3.4,
-      "rating": "WATCH",
-      "bull": 0.0,
-      "bear": 2.4,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.571123302942367,
-      "targets": [
-        0.5435650455864496,
-        0.527030091172899
-      ],
-      "risk_pct": 1.9680955083676133,
-      "signals": [
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-8.8% vs BTC over 24 bars (coin -8.8%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "macd_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "MACD crossed below signal line, 1 bar ago"
-        },
-        {
-          "tf": "1h",
-          "name": "ema_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "EMA9 crossed below EMA21"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.5577,
-          "rsi": 44.64091222731577,
-          "adx": 14.528631809405468,
-          "atr": 0.007348868628244669,
-          "atr_pct": 1.3177099925129405,
-          "vol_ratio": 0.9238779898685278,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 3.0,
-          "net": -3.0,
-          "signals": [
-            {
-              "name": "macd_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "MACD crossed below signal line, 1 bar ago"
-            },
-            {
-              "name": "ema_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "EMA9 crossed below EMA21"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.5633,
-          "rsi": 46.51755453948055,
-          "adx": 23.128208148339212,
-          "atr": 0.014883012055305709,
-          "atr_pct": 2.6421111406543063,
-          "vol_ratio": 0.49256729531374976,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-8.8% vs BTC over 24 bars (coin -8.8%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "ADA/USDT",
-      "base": "ADA",
-      "price": 0.1249,
-      "change_24h": 0.4019292604501607,
-      "quote_volume": 4083294.86688964,
-      "direction": "bear",
-      "score": 3.4,
-      "rating": "WATCH",
-      "bull": 0.0,
-      "bear": 2.4,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.12725564793667898,
-      "targets": [
-        0.12136652809498154,
-        0.11783305618996308
-      ],
-      "risk_pct": 1.8860271710800434,
-      "signals": [
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-6.5% vs BTC over 24 bars (coin -6.5%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "macd_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "MACD crossed below signal line, 2 bars ago"
-        },
-        {
-          "tf": "1h",
-          "name": "ema_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "EMA9 crossed below EMA21"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.1247,
-          "rsi": 41.96190635999681,
-          "adx": 19.844772819314148,
-          "atr": 0.0015704319577859829,
-          "atr_pct": 1.2593680495477009,
-          "vol_ratio": 1.0857286396755201,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 3.0,
-          "net": -3.0,
-          "signals": [
-            {
-              "name": "macd_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "MACD crossed below signal line, 2 bars ago"
-            },
-            {
-              "name": "ema_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "EMA9 crossed below EMA21"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.1267,
-          "rsi": 48.02818070965528,
-          "adx": 23.30063263015517,
-          "atr": 0.0031561963131621147,
-          "atr_pct": 2.491078384500485,
-          "vol_ratio": 1.1364821202093398,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-6.5% vs BTC over 24 bars (coin -6.5%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "AAVE/USDT",
-      "base": "AAVE",
-      "price": 89.17,
-      "change_24h": -1.60008828073273,
-      "quote_volume": 1652060.56072071,
-      "direction": "bear",
-      "score": 3.4,
-      "rating": "WATCH",
-      "bull": 0.0,
-      "bear": 2.4,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 90.72328760268067,
-      "targets": [
-        86.840068595979,
-        84.510137191958
-      ],
-      "risk_pct": 1.7419396688131301,
-      "signals": [
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-5.5% vs BTC over 24 bars (coin -5.5%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "macd_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "MACD crossed below signal line, 1 bar ago"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "1h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "-4.3% vs BTC over 24 bars (coin -1.8%, BTC +2.4%)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 89.33,
-          "rsi": 37.38691421681378,
-          "adx": 13.8793399760984,
-          "atr": 1.0355250684537787,
-          "atr_pct": 1.1592131069671763,
-          "vol_ratio": 1.407689978053762,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 3.0,
-          "net": -3.0,
-          "signals": [
-            {
-              "name": "macd_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "MACD crossed below signal line, 1 bar ago"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-4.3% vs BTC over 24 bars (coin -1.8%, BTC +2.4%)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 90.83,
-          "rsi": 44.97095249868717,
-          "adx": 20.45604077617321,
-          "atr": 2.209903305244115,
-          "atr_pct": 2.4330103547771826,
-          "vol_ratio": 0.43990083104374617,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-5.5% vs BTC over 24 bars (coin -5.5%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "NIGHT/USDT",
-      "base": "NIGHT",
-      "price": 0.03633,
-      "change_24h": -3.4341608633246503,
-      "quote_volume": 1592661.0878779,
-      "direction": "bear",
-      "score": 3.2,
-      "rating": "WATCH",
-      "bull": 0.0,
-      "bear": 2.2,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.037297779670620874,
-      "targets": [
-        0.03487833049406869,
-        0.033426660988137374
-      ],
-      "risk_pct": 2.663858163008187,
-      "signals": [
-        {
-          "tf": "4h",
-          "name": "ema_cross",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "EMA9 crossed below EMA21, 2 bars ago"
-        },
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-3.9% vs BTC over 24 bars (coin -3.8%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "-5.3% vs BTC over 24 bars (coin -2.9%, BTC +2.4%)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.036382,
-          "rsi": 36.40658512629452,
-          "adx": 14.257338652299584,
-          "atr": 0.0006451864470805829,
-          "atr_pct": 1.773367179046185,
-          "vol_ratio": 0.38705541404860433,
-          "trend": "mixed",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 1.0,
-          "net": -1.0,
-          "signals": [
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-5.3% vs BTC over 24 bars (coin -2.9%, BTC +2.4%)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.03758,
-          "rsi": 47.05170338519836,
-          "adx": 21.150733288377786,
-          "atr": 0.0014603949499720705,
-          "atr_pct": 3.88609619471014,
-          "vol_ratio": 0.3673829764022685,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 3.0,
-          "net": -3.0,
-          "signals": [
-            {
-              "name": "ema_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "EMA9 crossed below EMA21, 2 bars ago"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-3.9% vs BTC over 24 bars (coin -3.8%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "ARB/USDT",
-      "base": "ARB",
-      "price": 0.10355,
-      "change_24h": 2.5958585158030316,
-      "quote_volume": 3291065.386338324,
-      "direction": "bear",
-      "score": 3.0,
-      "rating": "WATCH",
-      "bull": 0.0,
-      "bear": 2.0,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.10603793176499833,
-      "targets": [
-        0.0998181023525025,
-        0.09608620470500502
-      ],
-      "risk_pct": 2.402638112021563,
-      "signals": [
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-5.2% vs BTC over 24 bars (coin -5.2%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "macd_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "MACD crossed below signal line, 1 bar ago"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.10319,
-          "rsi": 44.49788938662776,
-          "adx": 21.290953185701998,
-          "atr": 0.0016586211766655525,
-          "atr_pct": 1.6073468133206246,
-          "vol_ratio": 1.0192883822242564,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "macd_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "MACD crossed below signal line, 1 bar ago"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.10503,
-          "rsi": 49.14150825581697,
-          "adx": 23.047074572615387,
-          "atr": 0.0033119061796420086,
-          "atr_pct": 3.1532954200152417,
-          "vol_ratio": 0.7003444209205013,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-5.2% vs BTC over 24 bars (coin -5.2%, BTC +0.0%)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "XLM/USDT",
-      "base": "XLM",
-      "price": 0.1129,
-      "change_24h": 1.4102218629300278,
-      "quote_volume": 2562835.489714828,
-      "direction": "bear",
-      "score": 3.0,
-      "rating": "WATCH",
-      "bull": 0.0,
-      "bear": 2.0,
-      "aligned": 2,
-      "tf_count": 2,
-      "bonus": 1.0,
-      "factor": 1.0,
-      "stop": 0.11457208057216116,
-      "targets": [
-        0.11039187914175826,
-        0.10788375828351651
-      ],
-      "risk_pct": 1.4810279647131623,
-      "signals": [
-        {
-          "tf": "4h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        },
-        {
-          "tf": "4h",
-          "name": "rel_strength",
-          "direction": "bear",
-          "weight": 1.5,
-          "detail": "-5.4% vs BTC over 24 bars (coin -5.4%, BTC +0.0%)"
-        },
-        {
-          "tf": "1h",
-          "name": "macd_cross",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "MACD crossed below signal line, 1 bar ago"
-        },
-        {
-          "tf": "1h",
-          "name": "trend",
-          "direction": "bear",
-          "weight": 1.0,
-          "detail": "price < EMA50 < EMA200 (downtrend)"
-        }
-      ],
-      "timeframes": {
-        "1h": {
-          "timeframe": "1h",
-          "candle_time": "2026-12-23T14:00:00+00:00",
-          "close": 0.11321,
-          "rsi": 49.71889922290792,
-          "adx": 23.517744102882702,
-          "atr": 0.0011147203814407735,
-          "atr_pct": 0.9846483362253984,
-          "vol_ratio": 1.0942548432152945,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "macd_cross",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "MACD crossed below signal line, 1 bar ago"
-            },
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            }
-          ]
-        },
-        "4h": {
-          "timeframe": "4h",
-          "candle_time": "2026-12-23T08:00:00+00:00",
-          "close": 0.11404,
-          "rsi": 48.35820029550053,
-          "adx": 19.097216061815622,
-          "atr": 0.00235353637956846,
-          "atr_pct": 2.0637814622662747,
-          "vol_ratio": 0.6826183198226529,
-          "trend": "down",
-          "above_ema50": false,
-          "bull": 0,
-          "bear": 2.0,
-          "net": -2.0,
-          "signals": [
-            {
-              "name": "trend",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "price < EMA50 < EMA200 (downtrend)"
-            },
-            {
-              "name": "rel_strength",
-              "direction": "bear",
-              "weight": 1.0,
-              "detail": "-5.4% vs BTC over 24 bars (coin -5.4%, BTC +0.0%)"
+              "detail": "ADX 25, +DI dominant"
             }
           ]
         }
