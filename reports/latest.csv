@@ -1,8 +1,7 @@
 rank,symbol,direction,rating,score,price,change_24h_pct,quote_volume_24h,aligned_timeframes,stop,targets,risk_pct,signals,generated_at
-1,VVV/USDT,bull,MODERATE,5.4,31.55,4.13,2688516,2/2,30.704339481379897,32.81849077793016;34.08698155586031,2.68,1h:breakout; 1h:volume_spike; 4h:trend; 4h:rel_strength; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-23T21:17:59+00:00
-2,ENA/USDT,bull,MODERATE,4.7,0.12581,4.32,8345269,2/2,0.12191795526569356,0.13164806710145965;0.13748613420291933,3.09,1h:breakout; 4h:macd_cross; 4h:ema_cross; 4h:trend; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-23T21:17:59+00:00
-3,ZRO/USDT,bear,WATCH,4.4,0.614,-5.76,1755687,2/2,0.6300923654173092,0.5898614518740362;0.5657229037480723,2.62,4h:breakout; 4h:trend; 4h:rel_strength; 1h:trend; 1h:rel_strength,2026-12-23T21:17:59+00:00
-4,XSPCX/USDT,bull,WATCH,3.9,155.21,2.86,2310714,1/2,152.99475152470117,158.53287271294826;161.85574542589654,1.43,4h:breakout; 4h:macd_cross; 4h:ema_cross; 4h:trend; 1h:trend; 4h:adx; 1h:adx,2026-12-23T21:17:59+00:00
-5,MMT/USDT,bull,WATCH,3.5,0.1459,4.59,1523543,2/2,0.14042758761732213,0.1541086185740168;0.16231723714803362,3.75,4h:macd_cross; 4h:ema_cross; 4h:trend; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-23T21:17:59+00:00
-6,XANT/USDT,bull,WATCH,3.3,153.78,11.63,2140436,2/2,150.37570743826953,158.8864388425957;163.9928776851914,2.21,4h:macd_cross; 4h:trend; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-23T21:17:59+00:00
-7,XQQQ/USDT,bull,WATCH,3.1,678.16,1.15,2100555,2/2,674.5256975149022,683.6114537276467;689.0629074552933,0.54,1h:breakout; 4h:trend; 1h:trend; 4h:adx,2026-12-23T21:17:59+00:00
+1,XSPCX/USDT,bull,MODERATE,5.5,155.92,3.68,2376477,2/2,154.05188925734052,158.72216611398918;161.52433222797833,1.2,4h:breakout; 4h:macd_cross; 4h:ema_cross; 4h:trend; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-24T02:31:00+00:00
+2,XANT/USDT,bull,MODERATE,5.1,153.71,12.23,1996172,2/2,150.59288153325338,158.38567770011997;163.06135540023996,2.03,4h:breakout; 4h:macd_cross; 4h:ema_cross; 4h:trend; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-24T02:31:00+00:00
+3,ZRO/USDT,bear,MODERATE,4.8,0.606,-3.18,1377652,2/2,0.6211165765777155,0.5833251351334268;0.5606502702668535,2.49,4h:breakout; 4h:trend; 4h:rel_strength; 1h:trend; 1h:rel_strength,2026-12-24T02:31:00+00:00
+4,VVV/USDT,bull,WATCH,3.9,32.42,13.0,2561496,2/2,31.548487457699164,33.72726881345126;35.03453762690252,2.69,4h:macd_cross; 4h:trend; 4h:rel_strength; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-24T02:31:00+00:00
+5,WLD/USDT,bull,WATCH,3.5,0.2552,6.33,6697023,2/2,0.24730496374770108,0.2670425543784483;0.27888510875689665,3.09,4h:macd_cross; 4h:trend; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-24T02:31:00+00:00
+6,ENA/USDT,bull,WATCH,3.5,0.12521,7.46,6181584,2/2,0.12167642527400614,0.13051036208899075;0.1358107241779815,2.82,4h:macd_cross; 4h:ema_cross; 4h:trend; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-24T02:31:00+00:00
