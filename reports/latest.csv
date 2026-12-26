@@ -1,9 +1,4 @@
 rank,symbol,direction,rating,score,price,change_24h_pct,quote_volume_24h,aligned_timeframes,stop,targets,risk_pct,signals,generated_at
-1,STRN/USDT,bull,STRONG,10.15,0.05633,21.04,1918987,2/2,0.05346264176002126,0.06063103735996811;0.06493207471993623,5.09,4h:breakout; 4h:volume_spike; 1h:breakout; 4h:squeeze_breakout; 1h:volume_spike; 1h:squeeze_breakout; 4h:ema_cross; 4h:rel_strength; 1h:macd_cross; 1h:ema_cross; 1h:rel_strength,2026-12-26T16:18:01+00:00
-2,DOT/USDT,bear,WATCH,4.4,0.5409,-3.86,1086700,2/2,0.5489010185543325,0.5288984721685015;0.5168969443370028,1.48,4h:macd_cross; 4h:ema_cross; 4h:trend; 4h:rel_strength; 1h:trend; 1h:rel_strength; 1h:adx,2026-12-26T16:18:01+00:00
-3,CRV/USDT,bull,WATCH,4.3,0.1419,3.2,1041516,2/2,0.13921025894782882,0.14593461157825677;0.1499692231565135,1.9,1h:breakout; 4h:breakout; 1h:trend; 4h:adx; 1h:adx,2026-12-26T16:18:01+00:00
-4,PONS/USDT,bear,WATCH,4.2,0.12536,-8.17,1532850,2/2,0.1286717522741886,0.12039237158871713;0.11542474317743424,2.64,4h:breakout; 4h:macd_cross; 4h:rel_strength; 1h:trend; 1h:rel_strength; 1h:adx,2026-12-26T16:18:01+00:00
-5,VVV/USDT,bull,WATCH,3.9,32.98,1.73,1207617,2/2,32.374838977131944,33.88774153430208;34.79548306860416,1.83,1h:breakout; 4h:trend; 4h:rel_strength; 1h:trend; 4h:adx; 1h:adx,2026-12-26T16:18:01+00:00
-6,ME/USDT,bull,WATCH,3.8,0.03173,9.87,1011122,2/2,0.029428566413602784,0.03518215037959583;0.03863430075919165,7.25,4h:breakout; 4h:rel_strength; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-26T16:18:01+00:00
-7,TRUMP/USDT,bear,WATCH,3.2,0.7491,-2.16,1006975,2/2,0.7597095105965965,0.7331857341051052;0.7172714682102105,1.42,4h:macd_cross; 4h:trend; 4h:rel_strength; 1h:trend,2026-12-26T16:18:01+00:00
-8,HYPE/USDT,bull,WATCH,3.1,69.781,1.07,12190622,2/2,69.03289345353096,70.90315981970357;72.02531963940713,1.07,4h:trend; 1h:macd_cross; 1h:ema_cross; 1h:trend; 4h:adx,2026-12-26T16:18:01+00:00
+1,TAO/USDT,bull,STRONG,7.52,186.99,10.51,6495803,2/2,182.4793016375621,193.75604754365688;200.52209508731374,2.41,4h:breakout; 1h:breakout; 4h:volume_spike; 1h:volume_spike; 4h:trend; 4h:rel_strength; 1h:trend; 1h:rel_strength; 1h:adx,2026-12-26T20:49:23+00:00
+2,PONS/USDT,bear,WATCH,3.6,0.12413,-8.9,1727060,2/2,0.1271172951704304,0.11964905724435437;0.11516811448870874,2.41,4h:breakout; 4h:rel_strength; 1h:trend; 1h:rel_strength; 1h:adx,2026-12-26T20:49:23+00:00
+3,ARB/USDT,bear,WATCH,3.2,0.10544,-0.58,1967594,2/2,0.10699789874449478,0.10310315188325783;0.10076630376651567,1.48,4h:ema_cross; 4h:trend; 4h:rel_strength; 1h:macd_cross,2026-12-26T20:49:23+00:00
