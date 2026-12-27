@@ -1,4 +1,10 @@
 rank,symbol,direction,rating,score,price,change_24h_pct,quote_volume_24h,aligned_timeframes,stop,targets,risk_pct,signals,generated_at
-1,TAO/USDT,bull,STRONG,7.52,186.99,10.51,6495803,2/2,182.4793016375621,193.75604754365688;200.52209508731374,2.41,4h:breakout; 1h:breakout; 4h:volume_spike; 1h:volume_spike; 4h:trend; 4h:rel_strength; 1h:trend; 1h:rel_strength; 1h:adx,2026-12-26T20:49:23+00:00
-2,PONS/USDT,bear,WATCH,3.6,0.12413,-8.9,1727060,2/2,0.1271172951704304,0.11964905724435437;0.11516811448870874,2.41,4h:breakout; 4h:rel_strength; 1h:trend; 1h:rel_strength; 1h:adx,2026-12-26T20:49:23+00:00
-3,ARB/USDT,bear,WATCH,3.2,0.10544,-0.58,1967594,2/2,0.10699789874449478,0.10310315188325783;0.10076630376651567,1.48,4h:ema_cross; 4h:trend; 4h:rel_strength; 1h:macd_cross,2026-12-26T20:49:23+00:00
+1,LIT/USDT,bull,MODERATE,4.7,2.6455,0.12,2887359,2/2,2.583691036952958,2.738213444570563;2.830926889141126,2.34,1h:breakout; 4h:trend; 4h:rel_strength; 1h:macd_cross; 1h:trend; 4h:adx; 1h:adx,2026-12-27T00:39:34+00:00
+2,ENA/USDT,bull,MODERATE,4.5,0.1294,-1.68,1288953,2/2,0.12730342629884264,0.13254486055173603;0.13568972110347205,1.62,1h:breakout; 4h:trend; 4h:rel_strength; 1h:ema_cross; 1h:trend; 4h:adx,2026-12-27T00:39:34+00:00
+3,STRN/USDT,bull,WATCH,4.0,0.05311,10.62,2741927,2/2,0.049398837283738777,0.05867674407439183;0.06424348814878367,6.99,4h:breakout; 4h:ema_cross; 4h:rel_strength; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-27T00:39:34+00:00
+4,TAO/USDT,bull,WATCH,3.5,185.7,6.29,7090395,2/2,180.7444146652449,193.13337800213262;200.56675600426524,2.67,4h:breakout; 4h:trend; 4h:rel_strength; 1h:trend; 1h:rel_strength; 1h:adx,2026-12-27T00:39:34+00:00
+5,UNI/USDT,bull,WATCH,3.5,4.516,0.6,3182772,2/2,4.453578214653096,4.609632678020358;4.703265356040714,1.38,1h:breakout; 4h:macd_cross; 1h:trend; 4h:adx,2026-12-27T00:39:34+00:00
+6,DOGE/USDT,bear,WATCH,3.4,0.04884,-2.71,7855130,2/2,0.04933635017632282,0.04809547473551578;0.04735094947103156,1.02,4h:ema_cross; 4h:trend; 4h:rel_strength; 1h:macd_cross; 1h:adx,2026-12-27T00:39:34+00:00
+7,GRAM/USDT,bear,WATCH,3.4,0.7234,-1.61,2219452,2/2,0.7337136608008068,0.7079295087987898;0.6924590175975797,1.43,4h:macd_cross; 4h:ema_cross; 4h:trend; 4h:rel_strength; 1h:macd_cross; 1h:ema_cross; 1h:trend,2026-12-27T00:39:34+00:00
+8,CHIP/USDT,bull,WATCH,3.3,0.01993,2.84,1024717,2/2,0.019309670136389734,0.0208604947954154;0.0217909895908308,3.11,4h:rel_strength; 1h:macd_cross; 1h:trend; 1h:rel_strength; 4h:adx; 1h:adx,2026-12-27T00:39:34+00:00
+9,PUMP/USDT,bull,WATCH,3.1,0.00312,-1.89,1937051,2/2,0.003065598891547612,0.003201601662678582;0.003283203325357164,1.74,4h:trend; 4h:rel_strength; 1h:macd_cross; 1h:ema_cross; 1h:trend; 4h:adx,2026-12-27T00:39:34+00:00
