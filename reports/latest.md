@@ -1,181 +1,186 @@
-# Crypto Scanner · 2026-12-30 20:17 (Asia/Dhaka)
+# Crypto Scanner · 2026-12-31 05:55 (Asia/Dhaka)
 
-**Source:** okx (live exchange data) · **Data as of:** 2026-12-30 20:00 (Asia/Dhaka) (newest closed 1h candle) · **Timeframes:** 1h, 4h · **Coins scanned:** 67/67 · **Run time:** 23s
+**Source:** okx (live exchange data) · **Data as of:** 2026-12-31 05:00 (Asia/Dhaka) (newest closed 1h candle) · **Timeframes:** 1h, 4h · **Coins scanned:** 71/71 · **Run time:** 23s
 
 ## Market overview
 
 | Metric | Value |
 |---|---|
-| Mood | **risk-on**: 76% of coins above EMA50 (1h) |
-| BTC | 48,810.10 · +1.1% 24h · uptrend · RSI 59 |
-| Setups found | 16 bullish · 2 bearish |
-| Top gainers (24h) | BANANA +27.4%, STRK +24.9%, ZAMA +20.6%, ZEC +17.6%, DASH +16.6% |
-| Top losers (24h) | CORE -12.5%, TAO -10.3%, CTC -8.1%, LIT -7.8%, VVV -5.2% |
+| Mood | **risk-on**: 68% of coins above EMA50 (1h) |
+| BTC | 49,643.00 · +3.1% 24h · uptrend · RSI 67 |
+| Setups found | 11 bullish · 11 bearish |
+| Top gainers (24h) | ENJ +41.7%, STRK +25.4%, BANANA +20.4%, DASH +17.6%, ZAMA +17.2% |
+| Top losers (24h) | TAO -11.6%, CETUS -11.2%, BASED -6.0%, XSOXL -4.6%, XNVDA -2.6% |
 
 ## Top setups
 
 | # | Coin | Direction | Score | Rating | Price | 24h | Volume | TFs | Signals |
 |--:|---|---|--:|---|--:|--:|--:|:-:|---|
-| 1 | **CHIP/USDT** | 🟢 BULL | 7.3 | STRONG | 0.02149 | +7.2% | 1.1M | 2/2 | breakout (4h), squeeze_breakout (4h), volume_spike (1h), macd_cross (4h) +3 |
-| 2 | **OP/USDT** | 🟢 BULL | 7.1 | STRONG | 0.06541 | +5.9% | 1.8M | 2/2 | breakout (1h/4h), volume_spike (4h), squeeze_breakout (1h), ema_cross (4h) +2 |
-| 3 | **ZEC/USDT** | 🟢 BULL | 6.0 | MODERATE | 970.2100 | +17.6% | 86.2M | 2/2 | breakout (4h), squeeze_breakout (4h), trend (1h/4h), rel_strength (1h/4h) +1 |
-| 4 | **ALGO/USDT** | 🟢 BULL | 5.9 | MODERATE | 0.11843 | +9.6% | 3.1M | 2/2 | breakout (4h), squeeze_breakout (4h), trend (1h/4h), rel_strength (1h/4h) +1 |
-| 5 | **CC/USDT** | 🟢 BULL | 5.8 | MODERATE | 0.10048 | +7.1% | 5.8M | 2/2 | breakout (1h/4h), macd_cross (4h), trend (1h/4h), rel_strength (1h/4h) +1 |
-| 6 | **XPL/USDT** | 🟢 BULL | 5.6 | MODERATE | 0.02594 | +9.2% | 1.0M | 2/2 | breakout (1h/4h), ema_cross (4h), rel_strength (1h/4h), adx (1h) |
-| 7 | **ZAMA/USDT** | 🟢 BULL | 5.2 | MODERATE | 0.03547 | +20.6% | 2.3M | 2/2 | breakout (4h), volume_spike (4h), rel_strength (1h/4h), trend (1h) +1 |
-| 8 | **STRK/USDT** | 🟢 BULL | 5.1 | MODERATE | 0.07123 | +24.9% | 17.6M | 2/2 | breakout (1h), ema_cross (4h), trend (1h/4h), rel_strength (1h/4h) +1 |
-| 9 | **NEAR/USDT** | 🟢 BULL | 5.0 | MODERATE | 2.4680 | +11.1% | 19.9M | 2/2 | breakout (1h/4h), rel_strength (1h/4h), trend (1h), adx (1h) |
-| 10 | **DASH/USDT** | 🟢 BULL | 4.8 | MODERATE | 33.6700 | +16.6% | 1.8M | 2/2 | breakout (4h), ema_cross (4h), rel_strength (1h/4h), trend (1h) +1 |
-| 11 | **TAO/USDT** | 🔴 BEAR | 4.7 | MODERATE | 157.3000 | -10.3% | 12.0M | 2/2 | breakout (1h/4h), rel_strength (1h/4h), trend (1h), adx (1h) |
-| 12 | **PENGU/USDT** | 🟢 BULL | 4.7 | MODERATE | 0.00353400 | +3.7% | 2.3M | 2/2 | breakout (4h), rel_strength (1h/4h), trend (1h), adx (1h/4h) |
-| 13 | **MON/USDT** | 🟢 BULL | 4.1 | WATCH | 0.00949800 | +6.0% | 1.6M | 2/2 | breakout (1h), macd_cross (4h), rel_strength (1h/4h), trend (1h) +1 |
-| 14 | **PUMP/USDT** | 🟢 BULL | 3.7 | WATCH | 0.00354300 | +2.9% | 6.9M | 2/2 | breakout (1h), macd_cross (4h), trend (1h/4h), rel_strength (4h) +1 |
-| 15 | **UNI/USDT** | 🟢 BULL | 3.7 | WATCH | 4.8400 | +4.7% | 5.9M | 2/2 | breakout (1h), trend (1h/4h), rel_strength (4h), adx (4h) |
-| 16 | **WIF/USDT** | 🟢 BULL | 3.4 | WATCH | 0.12020 | +10.3% | 3.0M | 2/2 | breakout (4h), rel_strength (1h/4h), trend (1h), adx (1h/4h) |
-| 17 | **LIT/USDT** | 🔴 BEAR | 3.2 | WATCH | 2.2812 | -7.8% | 16.3M | 2/2 | breakout (4h), rel_strength (1h/4h), trend (1h), adx (1h/4h) |
-| 18 | **RE/USDT** | 🟢 BULL | 3.0 | WATCH | 0.14533 | +7.6% | 1.6M | 1/2 | breakout (4h), ema_cross (4h), rel_strength (1h/4h), adx (1h) |
+| 1 | **ENJ/USDT** | 🟢 BULL | 7.3 | STRONG | 0.02099 | +41.7% | 1.9M | 2/2 | breakout (1h/4h), volume_spike (4h), ema_cross (4h), rel_strength (1h/4h) +2 |
+| 2 | **MAGIC/USDT** | 🟢 BULL | 6.5 | STRONG | 0.08394 | +14.8% | 1.3M | 2/2 | breakout (4h), volume_spike (4h), ema_cross (4h), trend (1h/4h) +2 |
+| 3 | **XSPCX/USDT** | 🔴 BEAR | 6.2 | MODERATE | 150.7000 | -2.4% | 1.9M | 2/2 | breakout (4h), squeeze_breakout (4h), macd_cross (4h), ema_cross (4h) +3 |
+| 4 | **UNI/USDT** | 🟢 BULL | 5.3 | MODERATE | 4.9110 | +8.5% | 8.0M | 2/2 | breakout (1h), macd_cross (4h), trend (1h/4h), rel_strength (1h/4h) +1 |
+| 5 | **STRK/USDT** | 🟢 BULL | 5.2 | MODERATE | 0.07350 | +25.4% | 20.8M | 2/2 | breakout (1h/4h), trend (1h/4h), rel_strength (1h/4h), adx (1h/4h) |
+| 6 | **DASH/USDT** | 🟢 BULL | 5.0 | MODERATE | 34.2900 | +17.6% | 2.3M | 2/2 | breakout (1h/4h), rel_strength (1h/4h), macd_cross (1h), trend (1h) +1 |
+| 7 | **FET/USDT** | 🔴 BEAR | 5.0 | MODERATE | 0.07298 | +0.8% | 1.6M | 2/2 | breakout (4h), macd_cross (4h), trend (1h/4h), rel_strength (1h/4h) +1 |
+| 8 | **NEAR/USDT** | 🟢 BULL | 4.8 | MODERATE | 2.5510 | +12.0% | 21.8M | 2/2 | breakout (1h/4h), rel_strength (1h/4h), trend (1h), adx (1h/4h) |
+| 9 | **OP/USDT** | 🟢 BULL | 4.4 | WATCH | 0.06615 | +8.3% | 2.1M | 2/2 | breakout (4h), ema_cross (4h), trend (1h), rel_strength (1h) +1 |
+| 10 | **XSOXL/USDT** | 🔴 BEAR | 4.2 | WATCH | 35.3300 | -4.6% | 8.8M | 2/2 | breakout (4h), trend (1h/4h), rel_strength (1h/4h), adx (1h) |
+| 11 | **XMU/USDT** | 🔴 BEAR | 4.2 | WATCH | 696.0100 | -2.1% | 2.2M | 2/2 | breakout (4h), rel_strength (1h/4h), trend (1h), adx (1h/4h) |
+| 12 | **OKB/USDT** | 🟢 BULL | 4.1 | WATCH | 89.0800 | +2.4% | 5.9M | 2/2 | breakout (1h), trend (1h/4h), rel_strength (4h), macd_cross (1h) +1 |
+| 13 | **XCRCL/USDT** | 🔴 BEAR | 4.1 | WATCH | 44.2600 | -1.4% | 3.2M | 2/2 | breakout (4h), trend (1h/4h), rel_strength (1h/4h), adx (1h) |
+| 14 | **WLFI/USDT** | 🟢 BULL | 4.0 | WATCH | 0.00676200 | +8.3% | 1.5M | 2/2 | breakout (4h), ema_cross (4h), rel_strength (1h), adx (1h) |
+| 15 | **SUI/USDT** | 🔴 BEAR | 3.8 | WATCH | 0.55440 | +0.9% | 5.2M | 1/2 | breakout (4h), macd_cross (4h), trend (1h/4h), rel_strength (1h/4h) |
+| 16 | **XGOOGL/USDT** | 🔴 BEAR | 3.8 | WATCH | 282.1200 | -0.7% | 1.1M | 2/2 | breakout (4h), trend (1h), rel_strength (1h), adx (1h/4h) |
+| 17 | **XAUT/USDT** | 🔴 BEAR | 3.4 | WATCH | 3,515.20 | -0.6% | 6.0M | 2/2 | breakout (4h), trend (1h/4h), rel_strength (1h), adx (1h/4h) |
+| 18 | **MMT/USDT** | 🟢 BULL | 3.3 | WATCH | 0.15240 | +1.8% | 1.2M | 2/2 | trend (1h/4h), rel_strength (4h), ema_cross (1h), adx (4h) |
+| 19 | **XLM/USDT** | 🔴 BEAR | 3.2 | WATCH | 0.10846 | -1.5% | 3.0M | 1/2 | breakout (4h), trend (1h/4h), rel_strength (1h/4h) |
+| 20 | **XPL/USDT** | 🟢 BULL | 3.2 | WATCH | 0.02517 | +6.2% | 1.4M | 1/2 | breakout (4h), ema_cross (4h), rel_strength (4h), adx (1h) |
+| 21 | **XNVDA/USDT** | 🔴 BEAR | 3.0 | WATCH | 136.1100 | -2.6% | 2.9M | 2/2 | breakout (4h), trend (1h), rel_strength (1h), adx (1h) |
+| 22 | **XSNDK/USDT** | 🔴 BEAR | 3.0 | WATCH | 85.4000 | -0.9% | 1.1M | 2/2 | macd_cross (4h), ema_cross (4h), trend (1h/4h), rel_strength (1h) |
 
 ## Setup details
 
-### 1. CHIP/USDT · 🟢 BULL · score 7.3 (STRONG)
+### 1. ENJ/USDT · 🟢 BULL · score 7.3 (STRONG)
 
-- **Price:** 0.02149 (+7.2% 24h) · **24h volume:** 1.1M USDT
-- **1h:** RSI 68 · ADX 39 · uptrend · volume x3.9 · ATR 2.08%
-- **4h:** RSI 63 · ADX 42 · mixed · volume x0.7 · ATR 4.13%
+- **Price:** 0.02099 (+41.7% 24h) · **24h volume:** 1.9M USDT
+- **1h:** RSI 83 · ADX 56 · uptrend · volume x2.9 · ATR 6.32%
+- **4h:** RSI 85 · ADX 29 · mixed · volume x83.0 · ATR 3.80%
 - **Signals:**
-  - `4h` **breakout**: closed beyond 20-bar high (0.02089), volume x2.7, 1 bar ago
-  - `4h` **squeeze_breakout**: volatility squeeze released upward (close above the Bollinger upper band)
-  - `1h` **volume_spike**: volume x3.9 of average, candle +1.9%
-  - `4h` **macd_cross**: MACD crossed above signal line, 1 bar ago
-  - `4h` **rel_strength**: +8.8% vs BTC over 24 bars (coin +7.6%, BTC -1.2%)
+  - `4h` **breakout**: closed beyond 20-bar high (0.01598), volume x83.0
+  - `4h` **volume_spike**: volume x83.0 of average, candle +26.2%
+  - `1h` **breakout**: closed beyond 20-bar high (0.02240), volume x13.0, 1 bar ago
+  - `4h` **ema_cross**: EMA9 crossed above EMA21, 2 bars ago
+  - `4h` **rel_strength**: +31.3% vs BTC over 24 bars (coin +29.1%, BTC -2.2%)
   - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `1h` **rel_strength**: +7.4% vs BTC over 24 bars (coin +8.5%, BTC +1.1%)
-  - `4h` **adx**: ADX 42, +DI dominant
-  - `1h` **adx**: ADX 39, +DI dominant
-- **Score:** bull 6.3 vs bear 0.0 · timeframes agreeing 2/2 · confluence +1.0
-- **Reference levels** (ATR x1.5): stop 0.02082 (3.1% away) · targets 0.02250, 0.02351
-
-### 2. OP/USDT · 🟢 BULL · score 7.1 (STRONG)
-
-- **Price:** 0.06541 (+5.9% 24h) · **24h volume:** 1.8M USDT
-- **1h:** RSI 69 · ADX 31 · mixed · volume x1.8 · ATR 1.48%
-- **4h:** RSI 64 · ADX 17 · mixed · volume x3.7 · ATR 2.41%
-- **Signals:**
-  - `4h` **breakout**: closed beyond 20-bar high (0.06425), volume x3.7
-  - `1h` **breakout**: closed beyond 20-bar high (0.06430), volume x10.1, 2 bars ago
-  - `4h` **volume_spike**: volume x3.7 of average, candle +5.5%
-  - `1h` **squeeze_breakout**: volatility squeeze released upward (close above the Bollinger upper band)
-  - `4h` **ema_cross**: EMA9 crossed above EMA21
-  - `4h` **rel_strength**: +3.7% vs BTC over 24 bars (coin +2.5%, BTC -1.2%)
-  - `1h` **rel_strength**: +3.4% vs BTC over 24 bars (coin +4.5%, BTC +1.1%)
-  - `1h` **adx**: ADX 31, +DI dominant
-- **Against:** 1h rsi_reversal
-- **Score:** bull 6.7 vs bear 0.6 · timeframes agreeing 2/2 · confluence +1.0
-- **Reference levels** (ATR x1.5): stop 0.06397 (2.2% away) · targets 0.06756, 0.06972
-
-### 3. ZEC/USDT · 🟢 BULL · score 6.0 (MODERATE)
-
-- **Price:** 970.2100 (+17.6% 24h) · **24h volume:** 86.2M USDT
-- **1h:** RSI 72 · ADX 56 · uptrend · volume x0.3 · ATR 2.03%
-- **4h:** RSI 78 · ADX 44 · uptrend · volume x1.5 · ATR 3.45%
-- **Signals:**
-  - `4h` **breakout**: closed beyond 20-bar high (891.8200), volume x3.7, 1 bar ago
-  - `4h` **squeeze_breakout**: volatility squeeze released upward (close above the Bollinger upper band)
-  - `4h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `4h` **rel_strength**: +18.4% vs BTC over 24 bars (coin +17.2%, BTC -1.2%)
-  - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `1h` **rel_strength**: +15.3% vs BTC over 24 bars (coin +16.4%, BTC +1.1%)
-  - `4h` **adx**: ADX 44, +DI dominant
+  - `1h` **rel_strength**: +42.6% vs BTC over 24 bars (coin +45.6%, BTC +3.1%)
+  - `4h` **adx**: ADX 29, +DI dominant
   - `1h` **adx**: ADX 56, +DI dominant
 - **Against:** 4h rsi_extreme; 1h rsi_extreme
-- **Score:** bull 5.5 vs bear 0.5 · timeframes agreeing 2/2 · confluence +1.0
-- **Reference levels** (ATR x1.5): stop 941.0984 (3.0% away) · targets 1,013.88, 1,057.54
+- **Score:** bull 6.8 vs bear 0.5 · timeframes agreeing 2/2 · confluence +1.0
+- **Reference levels** (ATR x1.5): stop 0.01895 (9.7% away) · targets 0.02406, 0.02712
 
-### 4. ALGO/USDT · 🟢 BULL · score 5.9 (MODERATE)
+### 2. MAGIC/USDT · 🟢 BULL · score 6.5 (STRONG)
 
-- **Price:** 0.11843 (+9.6% 24h) · **24h volume:** 3.1M USDT
-- **1h:** RSI 60 · ADX 49 · uptrend · volume x1.0 · ATR 2.13%
-- **4h:** RSI 68 · ADX 31 · uptrend · volume x1.9 · ATR 3.33%
+- **Price:** 0.08394 (+14.8% 24h) · **24h volume:** 1.3M USDT
+- **1h:** RSI 60 · ADX 55 · uptrend · volume x0.3 · ATR 3.08%
+- **4h:** RSI 73 · ADX 32 · uptrend · volume x4.8 · ATR 4.18%
 - **Signals:**
-  - `4h` **breakout**: closed beyond 20-bar high (0.11653), volume x2.4, 1 bar ago
-  - `4h` **squeeze_breakout**: volatility squeeze released upward (close above the Bollinger upper band)
-  - `4h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `4h` **rel_strength**: +13.4% vs BTC over 24 bars (coin +12.1%, BTC -1.2%)
-  - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `1h` **rel_strength**: +8.2% vs BTC over 24 bars (coin +9.3%, BTC +1.1%)
-  - `4h` **adx**: ADX 31, +DI dominant
-  - `1h` **adx**: ADX 49, +DI dominant
-- **Against:** 1h rsi_reversal
-- **Score:** bull 5.5 vs bear 0.6 · timeframes agreeing 2/2 · confluence +1.0
-- **Reference levels** (ATR x1.5): stop 0.11467 (3.2% away) · targets 0.12407, 0.12971
-
-### 5. CC/USDT · 🟢 BULL · score 5.8 (MODERATE)
-
-- **Price:** 0.10048 (+7.1% 24h) · **24h volume:** 5.8M USDT
-- **1h:** RSI 67 · ADX 25 · uptrend · volume x0.9 · ATR 2.34%
-- **4h:** RSI 63 · ADX 23 · uptrend · volume x0.9 · ATR 4.25%
-- **Signals:**
-  - `4h` **breakout**: closed beyond 20-bar high (0.09796), 1 bar ago
-  - `1h` **breakout**: closed beyond 20-bar high (0.10016)
-  - `4h` **macd_cross**: MACD crossed above signal line, 2 bars ago
-  - `4h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `4h` **rel_strength**: +7.2% vs BTC over 24 bars (coin +6.0%, BTC -1.2%)
-  - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `1h` **rel_strength**: +7.8% vs BTC over 24 bars (coin +8.9%, BTC +1.1%)
-  - `1h` **adx**: ADX 25, +DI dominant
-- **Score:** bull 4.8 vs bear 0.0 · timeframes agreeing 2/2 · confluence +1.0
-- **Reference levels** (ATR x1.5): stop 0.09691 (3.6% away) · targets 0.10583, 0.11119
-
-### 6. XPL/USDT · 🟢 BULL · score 5.6 (MODERATE)
-
-- **Price:** 0.02594 (+9.2% 24h) · **24h volume:** 1.0M USDT
-- **1h:** RSI 78 · ADX 28 · mixed · volume x2.9 · ATR 1.37%
-- **4h:** RSI 65 · ADX 24 · mixed · volume x3.0 · ATR 2.63%
-- **Signals:**
-  - `4h` **breakout**: closed beyond 20-bar high (0.02451), volume x3.0
-  - `1h` **breakout**: closed beyond 20-bar high (0.02533), volume x3.2, 2 bars ago
-  - `4h` **ema_cross**: EMA9 crossed above EMA21
-  - `4h` **rel_strength**: +6.5% vs BTC over 24 bars (coin +5.3%, BTC -1.2%)
-  - `1h` **rel_strength**: +6.3% vs BTC over 24 bars (coin +7.4%, BTC +1.1%)
-  - `1h` **adx**: ADX 28, +DI dominant
-- **Against:** 1h rsi_extreme
-- **Score:** bull 4.8 vs bear 0.2 · timeframes agreeing 2/2 · confluence +1.0
-- **Reference levels** (ATR x1.5): stop 0.02542 (2.0% away) · targets 0.02673, 0.02751
-
-### 7. ZAMA/USDT · 🟢 BULL · score 5.2 (MODERATE)
-
-- **Price:** 0.03547 (+20.6% 24h) · **24h volume:** 2.3M USDT
-- **1h:** RSI 69 · ADX 51 · uptrend · volume x0.4 · ATR 3.06%
-- **4h:** RSI 78 · ADX 27 · mixed · volume x12.8 · ATR 3.52%
-- **Signals:**
-  - `4h` **breakout**: closed beyond 20-bar high (0.03397), volume x12.8
-  - `4h` **volume_spike**: volume x12.8 of average, candle +6.2%
-  - `4h` **rel_strength**: +19.5% vs BTC over 24 bars (coin +18.2%, BTC -1.2%)
-  - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `1h` **rel_strength**: +16.8% vs BTC over 24 bars (coin +17.9%, BTC +1.1%)
-  - `4h` **adx**: ADX 27, +DI dominant
-  - `1h` **adx**: ADX 51, +DI dominant
-- **Against:** 1h rsi_reversal; 4h rsi_extreme
-- **Score:** bull 5.0 vs bear 0.9 · timeframes agreeing 2/2 · confluence +1.0
-- **Reference levels** (ATR x1.5): stop 0.03388 (4.5% away) · targets 0.03786, 0.04024
-
-### 8. STRK/USDT · 🟢 BULL · score 5.1 (MODERATE)
-
-- **Price:** 0.07123 (+24.9% 24h) · **24h volume:** 17.6M USDT
-- **1h:** RSI 80 · ADX 47 · uptrend · volume x2.1 · ATR 3.46%
-- **4h:** RSI 69 · ADX 25 · uptrend · volume x1.7 · ATR 4.65%
-- **Signals:**
-  - `1h` **breakout**: closed beyond 20-bar high (0.06894), volume x2.1
+  - `4h` **breakout**: closed beyond 20-bar high (0.07971), volume x11.4, 2 bars ago
+  - `4h` **volume_spike**: volume x4.8 of average, candle +3.0%
   - `4h` **ema_cross**: EMA9 crossed above EMA21, 2 bars ago
   - `4h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `4h` **rel_strength**: +12.7% vs BTC over 24 bars (coin +11.5%, BTC -1.2%)
+  - `4h` **rel_strength**: +8.2% vs BTC over 24 bars (coin +6.0%, BTC -2.2%)
   - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
-  - `1h` **rel_strength**: +25.4% vs BTC over 24 bars (coin +26.6%, BTC +1.1%)
-  - `4h` **adx**: ADX 25, +DI dominant
-  - `1h` **adx**: ADX 47, +DI dominant
-- **Against:** 1h rsi_extreme
-- **Score:** bull 4.3 vs bear 0.2 · timeframes agreeing 2/2 · confluence +1.0
-- **Reference levels** (ATR x1.5): stop 0.06748 (5.3% away) · targets 0.07685, 0.08247
+  - `1h` **rel_strength**: +11.5% vs BTC over 24 bars (coin +14.6%, BTC +3.1%)
+  - `4h` **adx**: ADX 32, +DI dominant
+  - `1h` **adx**: ADX 55, +DI dominant
+- **Against:** 1h macd_cross; 4h rsi_extreme
+- **Score:** bull 6.2 vs bear 0.7 · timeframes agreeing 2/2 · confluence +1.0
+- **Reference levels** (ATR x1.5): stop 0.08010 (4.6% away) · targets 0.08970, 0.09546
+
+### 3. XSPCX/USDT · 🔴 BEAR · score 6.2 (MODERATE)
+
+- **Price:** 150.7000 (-2.4% 24h) · **24h volume:** 1.9M USDT
+- **1h:** RSI 36 · ADX 28 · downtrend · volume x0.1 · ATR 0.76%
+- **4h:** RSI 37 · ADX 17 · mixed · volume x2.4 · ATR 1.35%
+- **Signals:**
+  - `4h` **breakout**: closed beyond 20-bar low (151.2800), volume x6.3, 1 bar ago
+  - `4h` **squeeze_breakout**: volatility squeeze released downward (close below the Bollinger lower band)
+  - `4h` **macd_cross**: MACD crossed below signal line, 1 bar ago
+  - `4h` **ema_cross**: EMA9 crossed below EMA21, 1 bar ago
+  - `1h` **trend**: price < EMA50 < EMA200 (downtrend)
+  - `1h` **rel_strength**: -5.5% vs BTC over 24 bars (coin -2.4%, BTC +3.1%)
+  - `1h` **adx**: ADX 28, -DI dominant
+- **Score:** bull 0.0 vs bear 5.2 · timeframes agreeing 2/2 · confluence +1.0
+- **Reference levels** (ATR x1.5): stop 152.4113 (1.1% away) · targets 148.1330, 145.5660
+
+### 4. UNI/USDT · 🟢 BULL · score 5.3 (MODERATE)
+
+- **Price:** 4.9110 (+8.5% 24h) · **24h volume:** 8.0M USDT
+- **1h:** RSI 70 · ADX 37 · uptrend · volume x1.9 · ATR 1.61%
+- **4h:** RSI 58 · ADX 32 · uptrend · volume x0.9 · ATR 2.78%
+- **Signals:**
+  - `1h` **breakout**: closed beyond 20-bar high (4.8550), volume x1.6, 1 bar ago
+  - `4h` **macd_cross**: MACD crossed above signal line, 1 bar ago
+  - `4h` **trend**: price > EMA50 > EMA200 (uptrend)
+  - `4h` **rel_strength**: +7.9% vs BTC over 24 bars (coin +5.7%, BTC -2.2%)
+  - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
+  - `1h` **rel_strength**: +4.0% vs BTC over 24 bars (coin +7.0%, BTC +3.1%)
+  - `4h` **adx**: ADX 32, +DI dominant
+  - `1h` **adx**: ADX 37, +DI dominant
+- **Score:** bull 4.3 vs bear 0.0 · timeframes agreeing 2/2 · confluence +1.0
+- **Reference levels** (ATR x1.5): stop 4.7934 (2.4% away) · targets 5.0874, 5.2638
+
+### 5. STRK/USDT · 🟢 BULL · score 5.2 (MODERATE)
+
+- **Price:** 0.07350 (+25.4% 24h) · **24h volume:** 20.8M USDT
+- **1h:** RSI 67 · ADX 55 · uptrend · volume x0.7 · ATR 4.02%
+- **4h:** RSI 70 · ADX 30 · uptrend · volume x1.6 · ATR 4.98%
+- **Signals:**
+  - `4h` **breakout**: closed beyond 20-bar high (0.06795), volume x2.8, 1 bar ago
+  - `1h` **breakout**: closed beyond 20-bar high (0.07417), 2 bars ago
+  - `4h` **trend**: price > EMA50 > EMA200 (uptrend)
+  - `4h` **rel_strength**: +19.2% vs BTC over 24 bars (coin +17.0%, BTC -2.2%)
+  - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
+  - `1h` **rel_strength**: +23.4% vs BTC over 24 bars (coin +26.5%, BTC +3.1%)
+  - `4h` **adx**: ADX 30, +DI dominant
+  - `1h` **adx**: ADX 55, +DI dominant
+- **Against:** 1h rsi_reversal; 4h rsi_extreme
+- **Score:** bull 5.1 vs bear 0.9 · timeframes agreeing 2/2 · confluence +1.0
+- **Reference levels** (ATR x1.5): stop 0.06904 (6.1% away) · targets 0.08018, 0.08687
+
+### 6. DASH/USDT · 🟢 BULL · score 5.0 (MODERATE)
+
+- **Price:** 34.2900 (+17.6% 24h) · **24h volume:** 2.3M USDT
+- **1h:** RSI 71 · ADX 44 · uptrend · volume x0.4 · ATR 2.27%
+- **4h:** RSI 71 · ADX 32 · mixed · volume x1.9 · ATR 3.14%
+- **Signals:**
+  - `4h` **breakout**: closed beyond 20-bar high (32.3100), volume x13.2, 2 bars ago
+  - `1h` **breakout**: closed beyond 20-bar high (34.5100)
+  - `4h` **rel_strength**: +12.3% vs BTC over 24 bars (coin +10.1%, BTC -2.2%)
+  - `1h` **macd_cross**: MACD crossed above signal line
+  - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
+  - `1h` **rel_strength**: +14.9% vs BTC over 24 bars (coin +18.0%, BTC +3.1%)
+  - `4h` **adx**: ADX 32, +DI dominant
+  - `1h` **adx**: ADX 44, +DI dominant
+- **Against:** 1h macd_cross; 4h rsi_extreme; 1h rsi_extreme
+- **Score:** bull 4.9 vs bear 0.9 · timeframes agreeing 2/2 · confluence +1.0
+- **Reference levels** (ATR x1.5): stop 33.1130 (3.4% away) · targets 36.0555, 37.8209
+
+### 7. FET/USDT · 🔴 BEAR · score 5.0 (MODERATE)
+
+- **Price:** 0.07298 (+0.8% 24h) · **24h volume:** 1.6M USDT
+- **1h:** RSI 46 · ADX 28 · downtrend · volume x1.2 · ATR 1.57%
+- **4h:** RSI 36 · ADX 23 · downtrend · volume x2.7 · ATR 2.91%
+- **Signals:**
+  - `4h` **breakout**: closed beyond 20-bar low (0.07198), volume x2.7
+  - `4h` **macd_cross**: MACD crossed below signal line
+  - `4h` **trend**: price < EMA50 < EMA200 (downtrend)
+  - `4h` **rel_strength**: -8.3% vs BTC over 24 bars (coin -10.6%, BTC -2.2%)
+  - `1h` **trend**: price < EMA50 < EMA200 (downtrend)
+  - `1h` **rel_strength**: -3.9% vs BTC over 24 bars (coin -0.8%, BTC +3.1%)
+  - `1h` **adx**: ADX 28, -DI dominant
+- **Against:** 4h macd_cross
+- **Score:** bull 0.6 vs bear 4.6 · timeframes agreeing 2/2 · confluence +1.0
+- **Reference levels** (ATR x1.5): stop 0.07469 (2.3% away) · targets 0.07041, 0.06784
+
+### 8. NEAR/USDT · 🟢 BULL · score 4.8 (MODERATE)
+
+- **Price:** 2.5510 (+12.0% 24h) · **24h volume:** 21.8M USDT
+- **1h:** RSI 74 · ADX 46 · uptrend · volume x2.0 · ATR 2.21%
+- **4h:** RSI 74 · ADX 29 · mixed · volume x1.3 · ATR 3.20%
+- **Signals:**
+  - `1h` **breakout**: closed beyond 20-bar high (2.5490), volume x2.0
+  - `4h` **breakout**: closed beyond 20-bar high (2.4990)
+  - `4h` **rel_strength**: +15.8% vs BTC over 24 bars (coin +13.6%, BTC -2.2%)
+  - `1h` **trend**: price > EMA50 > EMA200 (uptrend)
+  - `1h` **rel_strength**: +8.7% vs BTC over 24 bars (coin +11.8%, BTC +3.1%)
+  - `4h` **adx**: ADX 29, +DI dominant
+  - `1h` **adx**: ADX 46, +DI dominant
+- **Against:** 4h rsi_extreme; 1h rsi_extreme
+- **Score:** bull 4.3 vs bear 0.5 · timeframes agreeing 2/2 · confluence +1.0
+- **Reference levels** (ATR x1.5): stop 2.4662 (3.3% away) · targets 2.6782, 2.8054
 
 ## How to read this
 
